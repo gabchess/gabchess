@@ -67,7 +67,10 @@ The orchestrator routes each task and never builds. Workers load only the rules 
 
 ## <img src="assets/icons/library-big.svg" width="22" height="22" alt=""> Skills & augments
 
-<!-- Skills & augments diagram goes here: a light/dark <picture> pair in assets/diagrams/, like Marketing workflows. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/skills-augments-dark.png">
+  <img src="assets/diagrams/skills-augments-light.png" width="100%" alt="Task or Goal → Augment Plugin → Packaging → Skills → Agent / LLM → Output">
+</picture>
 
 Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Each folder teaches an agent one workflow, and any harness that reads SKILL.md can load it. An augment packages a workflow for your AI assistant as a plugin, built for content teams and developers. Private, invite-only.
 
