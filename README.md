@@ -88,10 +88,10 @@ Public repos you can read, run & fork.
 
 | Project | What it does | Language | Access |
 |:--|:--|:--|:--|
-| [RealCount](https://github.com/gabchess/realcount) | A follower audit that shows a creator which followers look alike and which ones interact. Relate graph, Streamlit & MCP. | Python | Open source |
+| [RealCount](https://github.com/gabchess/realcount) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python | Open source |
 | [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript | Open source |
 | [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against your limits before it signs. | JavaScript, TypeScript | Open source, MIT |
-| [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that waits for your approval before it acts. MCP & Zerion API. | Python | Open source, MIT |
+| [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python | Open source, MIT |
 | [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | A CLI that finds the Helius webhook events your app missed and writes a backfill you can replay. Helius API. | Rust | Open source, MIT |
 | [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | A debugger that names why a Solana transaction failed. Helius, Anchor & a Claude Code skill. | Rust | Open source |
 
@@ -102,7 +102,7 @@ Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Ea
 | Skill | What it does |
 |:--|:--|
 | [launch-factory](https://github.com/gabchess/skills/tree/main/skills/marketing/launch-factory) | Picks the product change worth announcing and drafts its launch posts for a person to publish. |
-| [review-change](https://github.com/gabchess/skills/tree/main/skills/reviews/review-change) | Reviews a change against the repo's standards and the task, and returns a verdict. |
+| [review-change](https://github.com/gabchess/skills/tree/main/skills/reviews/review-change) | Reviews a change against the repo's standards and against the task, with a verdict for each. |
 | [crash-lab](https://github.com/gabchess/skills/tree/main/skills/quality/crash-lab) | Tests whether an edit to an agent's instructions makes its work better or quietly breaks it. |
 | [3d-cinematic-website](https://github.com/gabchess/skills/tree/main/skills/websites/3d-cinematic-website) | Turns one page of your site into a cinematic scroll scene. |
 
