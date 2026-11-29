@@ -65,9 +65,73 @@ The orchestrator routes each task and never builds. Workers load only the rules 
 
 </details>
 
-### <img src="assets/icons/puzzle.svg" width="22" height="22" alt=""> Augments
+## <img src="assets/icons/library-big.svg" width="22" height="22" alt=""> Skills & augments
 
-An augment packages a workflow for your AI assistant as a plugin or skill folder. I build them for content teams and developers.
+<!-- Skills & augments diagram goes here: a light/dark <picture> pair in assets/diagrams/, like Marketing workflows. -->
+
+Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Each folder teaches an agent one workflow, and any harness that reads SKILL.md can load it. An augment packages a workflow for your AI assistant as a plugin, built for content teams and developers. Private, invite-only.
+
+| Skill | What it does |
+|:--|:--|
+| [launch-factory](https://github.com/gabchess/skills/tree/main/skills/marketing/launch-factory) | Picks the product change worth announcing and drafts its launch posts for a person to publish. |
+| [review-change](https://github.com/gabchess/skills/tree/main/skills/reviews/review-change) | Reviews a change against the repo's standards and against the task, with a verdict for each. |
+| [crash-lab](https://github.com/gabchess/skills/tree/main/skills/quality/crash-lab) | Tests whether an edit to an agent's instructions makes its work better or quietly breaks it. |
+| [3d-cinematic-website](https://github.com/gabchess/skills/tree/main/skills/websites/3d-cinematic-website) | Turns one page of your site into a cinematic scroll scene. |
+
+<details>
+<summary>23 more skills</summary>
+
+**Marketing**
+
+- [prospector](https://github.com/gabchess/skills/tree/main/skills/marketing/prospector): Turns B2B accounts into a checked lead shortlist, or names the next move on an open deal.
+- [tam-mapper](https://github.com/gabchess/skills/tree/main/skills/marketing/tam-mapper): Merges company lists into one deduped TAM scored against your ICP.
+- [outbound-lab](https://github.com/gabchess/skills/tree/main/skills/marketing/outbound-lab): Writes one cold email per top lead, and a skeptical buyer agent reviews each before you send.
+- [growth-bet](https://github.com/gabchess/skills/tree/main/skills/marketing/growth-bet): Picks the one growth bet your own funnel numbers point to.
+- [funnel-footprint](https://github.com/gabchess/skills/tree/main/skills/marketing/funnel-footprint): Reads the tracking a public site shows and turns it into a short growth brief.
+
+**Content**
+
+- [content-repurposer](https://github.com/gabchess/skills/tree/main/skills/content/content-repurposer): Turns one post, article or video into drafts for every platform.
+- [pillar-planner](https://github.com/gabchess/skills/tree/main/skills/content/pillar-planner): Plans next month's content mix from how past posts did.
+
+**Marketplace**
+
+- [sell-on-agensi](https://github.com/gabchess/skills/tree/main/skills/marketplace/sell-on-agensi): Packages a finished skill for sale on the Agensi marketplace.
+- [plugin-packager](https://github.com/gabchess/skills/tree/main/skills/marketplace/plugin-packager): Packages one skill as a plugin for Claude Code, Cowork, Codex & ChatGPT.
+
+**Orchestration**
+
+- [orchestrate-task](https://github.com/gabchess/skills/tree/main/skills/orchestration/orchestrate-task): Hands one task to a worker agent and stops with a clear ask when it fails twice.
+
+**Research**
+
+- [web-reach](https://github.com/gabchess/skills/tree/main/skills/research/web-reach): Reads a page, post or thread in full, so an agent quotes it instead of guessing.
+- [research-ledger](https://github.com/gabchess/skills/tree/main/skills/research/research-ledger): Answers a question from sources read in full, with every claim cited & checked.
+- [customer-voice-research](https://github.com/gabchess/skills/tree/main/skills/research/customer-voice-research): Collects the words real buyers use about a product, so your copy sounds like them.
+- [fact-check-claim](https://github.com/gabchess/skills/tree/main/skills/research/fact-check-claim): Says whether a published claim holds up, with every source graded.
+- [validate-idea](https://github.com/gabchess/skills/tree/main/skills/research/validate-idea): Tests demand for an idea before any code exists.
+
+**Quality**
+
+- [loading-probe](https://github.com/gabchess/skills/tree/main/skills/quality/loading-probe): Checks which instruction files & skills a harness loads, and whether it follows them.
+- [agentic-dead-rules-detector](https://github.com/gabchess/skills/tree/main/skills/quality/agentic-dead-rules-detector): Tests whether one rule in an agent's instructions changes its work.
+- [agent-governance-gate](https://github.com/gabchess/skills/tree/main/skills/quality/agent-governance-gate): Audits an agent repo for security, privacy & ownership gaps, then builds a policy that fails closed.
+
+**Solana**
+
+- [solana-tx-doctor](https://github.com/gabchess/skills/tree/main/skills/solana/solana-tx-doctor): Names why a Solana transaction failed and quotes the log line that proves it.
+
+**Visuals**
+
+- [social-diagrams](https://github.com/gabchess/skills/tree/main/skills/visuals/social-diagrams): Turns a social post into a hand-drawn whiteboard diagram.
+
+**Websites**
+
+- [share-storyboard](https://github.com/gabchess/skills/tree/main/skills/websites/share-storyboard): Plans a share-first page or card, like a recap, before anything is built.
+- [knowledge-islands](https://github.com/gabchess/skills/tree/main/skills/websites/knowledge-islands): Turns a topic into a 3D world with one floating island per idea.
+- [break-ui](https://github.com/gabchess/skills/tree/main/skills/websites/break-ui): Feeds a screen the worst data a real user could give it and reports what broke.
+
+</details>
 
 <details>
 <summary>5 augments</summary>
@@ -94,60 +158,6 @@ Public repos you can read, run & fork.
 | [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python | Open source, MIT |
 | [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | A CLI that finds the Helius webhook events your app missed and writes a backfill you can replay. Helius API. | Rust | Open source, MIT |
 | [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | A debugger that names why a Solana transaction failed. Helius, Anchor & a Claude Code skill. | Rust | Open source |
-
-## <img src="assets/icons/library-big.svg" width="22" height="22" alt=""> Skills
-
-Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Each folder teaches an agent one workflow, and any harness that reads SKILL.md can load it. Private, invite-only.
-
-| Skill | What it does |
-|:--|:--|
-| [launch-factory](https://github.com/gabchess/skills/tree/main/skills/marketing/launch-factory) | Picks the product change worth announcing and drafts its launch posts for a person to publish. |
-| [review-change](https://github.com/gabchess/skills/tree/main/skills/reviews/review-change) | Reviews a change against the repo's standards and against the task, with a verdict for each. |
-| [crash-lab](https://github.com/gabchess/skills/tree/main/skills/quality/crash-lab) | Tests whether an edit to an agent's instructions makes its work better or quietly breaks it. |
-| [3d-cinematic-website](https://github.com/gabchess/skills/tree/main/skills/websites/3d-cinematic-website) | Turns one page of your site into a cinematic scroll scene. |
-
-<details>
-<summary>14 more skills</summary>
-
-**Marketing**
-
-- [prospector](https://github.com/gabchess/skills/tree/main/skills/marketing/prospector): Turns B2B accounts into a checked lead shortlist, or names the next move on an open deal.
-- [tam-mapper](https://github.com/gabchess/skills/tree/main/skills/marketing/tam-mapper): Merges company lists into one deduped TAM scored against your ICP.
-
-**Marketplace**
-
-- [sell-on-agensi](https://github.com/gabchess/skills/tree/main/skills/marketplace/sell-on-agensi): Packages a finished skill for sale on the Agensi marketplace.
-- [plugin-packager](https://github.com/gabchess/skills/tree/main/skills/marketplace/plugin-packager): Packages one skill as a plugin for Claude Code, Cowork, Codex & ChatGPT.
-
-**Orchestration**
-
-- [orchestrate-task](https://github.com/gabchess/skills/tree/main/skills/orchestration/orchestrate-task): Hands one task to a worker agent and stops with a clear ask when it fails twice.
-
-**Research**
-
-- [web-reach](https://github.com/gabchess/skills/tree/main/skills/research/web-reach): Reads a page, post or thread in full, so an agent quotes it instead of guessing.
-- [research-ledger](https://github.com/gabchess/skills/tree/main/skills/research/research-ledger): Answers a question from sources read in full, with every claim cited & checked.
-
-**Quality**
-
-- [loading-probe](https://github.com/gabchess/skills/tree/main/skills/quality/loading-probe): Checks which instruction files & skills a harness loads, and whether it follows them.
-- [agentic-dead-rules-detector](https://github.com/gabchess/skills/tree/main/skills/quality/agentic-dead-rules-detector): Tests whether one rule in an agent's instructions changes its work.
-- [agent-governance-gate](https://github.com/gabchess/skills/tree/main/skills/quality/agent-governance-gate): Audits an agent repo for security, privacy & ownership gaps, then builds a policy that fails closed.
-
-**Solana**
-
-- [solana-tx-doctor](https://github.com/gabchess/skills/tree/main/skills/solana/solana-tx-doctor): Names why a Solana transaction failed and quotes the log line that proves it.
-
-**Visuals**
-
-- [social-diagrams](https://github.com/gabchess/skills/tree/main/skills/visuals/social-diagrams): Turns a social post into a hand-drawn whiteboard diagram.
-
-**Websites**
-
-- [share-storyboard](https://github.com/gabchess/skills/tree/main/skills/websites/share-storyboard): Plans a share-first page or card, like a recap, before anything is built.
-- [knowledge-islands](https://github.com/gabchess/skills/tree/main/skills/websites/knowledge-islands): Turns a topic into a 3D world with one floating island per idea.
-
-</details>
 
 ## <img src="assets/icons/workflow.svg" width="22" height="22" alt=""> Marketing workflows
 
