@@ -1,0 +1,11 @@
+flowchart TD
+    P("Gabe (person)") -->|"task"| O("Orchestrator (agent)")
+    R("agent-factory rules (repo)") -->|"AGENTS.md"| O
+    O -->|"brief: skills and tools to use"| W("Worker (agent)")
+    S("gabchess/skills (repo)") -->|"SKILL.md"| W
+    W -->|"calls"| T("Tools (MCP server)")
+    T -->|"results"| W
+    W -->|"one exact commit"| V("Independent review (agent)")
+    V -->|"verdict"| O
+    O -->|"report"| P
+    C("Crash Lab (evals)") -->|"tests rule changes"| R

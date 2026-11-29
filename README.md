@@ -4,9 +4,9 @@
 
 <a href="https://gabeonchain.com"><img src="assets/github-banner.png" width="100%" alt="Pixel art of a person working at a desk"></a>
 
-Hiii, I'm Gabe. I've worked for the past 15 years somewhere between why it matters and how it works in all things marketing, but esp. writing, ghostwriting, growth & socials. 
+Hiii, I'm Gabe, an AI engineer in Rio de Janeiro. Since Feb 2025 I build AI agents: harnesses, MCP servers, LLM evals, human-in-the-loop approvals, workflows & plugins. In short, tons of agent plumbing that helps people in their work and everyday lives.
 
-Since Feb 2025 I build AI agents: MCP servers, LLM evals, human-in-the-loop approvals, harnesses, workflows & plugins. In short, tons of agent plumbing that helps people in their work and everyday lives.
+Before that I spent 15 years somewhere between why it matters and how it works in all things marketing, esp. writing, ghostwriting, growth & socials. So many of my agents write and sell.
 
 In 2026 I finished an MBA in applied AI software engineering at UniPDS (480 hours): AI systems architecture, MCP, autonomous agents, fine-tuning (LoRA, PEFT), AI security & governance.
 
@@ -14,8 +14,8 @@ Stack: Python, TypeScript, Node.js, Fastify, Rust, PyTorch, pandas, MCP, LLM eva
 
 Open to remote roles worldwide and hybrid roles in Rio de Janeiro or São Paulo. [Resume](https://gabeonchain.com/resume) · [Book a call](https://calendly.com/gavafotos/30min)
 
-<a href="https://gabeonchain.com/marketing"><img alt="Marketing" src="https://img.shields.io/badge/-Marketing-29261f?style=for-the-badge&labelColor=29261f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2VmYjc3ZSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 <a href="https://gabeonchain.com/engineering"><img alt="Engineering" src="https://img.shields.io/badge/-Engineering-1e3a4c?style=for-the-badge&labelColor=1e3a4c&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzkxYjBjNCIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://gabeonchain.com/marketing"><img alt="Marketing" src="https://img.shields.io/badge/-Marketing-29261f?style=for-the-badge&labelColor=29261f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2VmYjc3ZSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 <a href="https://gabeonchain.com/blog.html"><img alt="Blog" src="https://img.shields.io/badge/-Blog-29261f?style=for-the-badge&labelColor=29261f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2M0YmFhYiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 <a href="https://gabeonchain.com/contact.html"><img alt="Contact" src="https://img.shields.io/badge/-Contact-29261f?style=for-the-badge&labelColor=29261f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2M0YmFhYiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 
@@ -23,65 +23,20 @@ Open to remote roles worldwide and hybrid roles in Rio de Janeiro or São Paulo.
 
 | Path | What I do |
 |:--|:--|
+| [Engineering](https://gabeonchain.com/engineering) · AI Engineer, Forward Deployed Engineer & Product Engineer | I help teams work better with AI, from finding the problem to building the fix with AI agents, MCP servers & evals, and bringing people along. |
 | [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer, Marketer & Writer | I shape brand narrative & write it everywhere: ghostwriting, content marketing, socials, launches, product education & SEO/AEO. |
-| [Engineering](https://gabeonchain.com/engineering) · Forward Deployed Engineer & Product Engineer | I help teams work better with AI, from finding the problem to building the fix with AI agents, MCP servers & evals, and bringing people along. |
 
 How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
 
-## <img src="assets/icons/git-branch.svg" width="22" height="22" alt=""> Open source
-
-Public repos you can read, run & fork. Scout and Hedwig are MCP servers you can install in your agent.
-
-| Project | What it does | Language | Access |
-|:--|:--|:--|:--|
-| [Scout](https://github.com/gabchess/scout-onchain) | An MCP server that gives your agent onchain analytics: wallet lookup, PnL and DCA proposals that wait for your approval. | Python | Open source, MIT |
-| [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that agents & humans consult before anything onchain. | JavaScript, TypeScript | Open source, MIT |
-| [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | Finds the Helius webhook events your log missed, refetches them and writes a backfill you can replay. | Rust | Open source, MIT |
-| [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | Names why a Solana transaction failed: a Rust CLI on Helius, an Anchor program that fails on purpose & a Claude Code skill. | Rust | Open source |
-
 ## <img src="assets/icons/hammer.svg" width="22" height="22" alt=""> Building now
 
-- **[Maria](https://meetmaria.app):** A live iOS app that gives older adults a plain-language second opinion on a suspicious message. I worked across the product, interface & AI workflow. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model.
-- **[Thoth](https://github.com/gabchess/thoth):** A self-improving agent harness built around search and learning. It retrieves from RAG evaluated with RAGAS, has a finished LoRA fine-tune & learns from human evals. In development, private.
-
-<table>
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <a href="https://meetmaria.app"><img src="assets/products/maria.png" width="260" alt="Maria, the friendly face of an iOS app that helps older adults check suspicious texts"></a>
-      <br><sub><b>Maria</b><br>An iOS app that checks suspicious texts for older adults</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://gabeonchain.com/wallet-wrapped"><img src="assets/products/wallet-wrapped.png" width="260" alt="Opening screen of Wallet Wrapped 2026 with a penguin mascot"></a>
-      <br><sub><b>Wallet Wrapped</b><br>A crypto wallet's year as a story you can share</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <a href="https://github.com/gabchess/hedwig"><img src="assets/products/hedwig.png" width="260" alt="Pixel art owl-cat mascot of Hedwig, an MCP server for onchain payments"></a>
-      <br><sub><b>Hedwig</b><br>An MCP server that checks an onchain payment before it goes out</sub>
-    </td>
-  </tr>
-</table>
-
-## <img src="assets/icons/workflow.svg" width="22" height="22" alt=""> Marketing workflows
-
-| Project | What it does |
-|:--|:--|
-| [Prospector](https://github.com/gabchess/prospector) | Researches accounts with sources and prepares a shortlist. A person approves before anything is exported. |
-| [Launch Factory](https://github.com/gabchess/launch-factory) | An AI agent drafts launch assets from release files. Python validates and renders them, and a person approves the claims. |
-| [TAM mapper](https://github.com/gabchess/gtm-tam-mapper) | Maps every account that could buy from you, deduped. |
-| [Wallet Wrapped](https://gabeonchain.com/wallet-wrapped) | Turns a crypto wallet's year into a 13-screen story and a card to share. Built on the Zerion API. MVP demo. |
-
-<details>
-<summary>5 more workflows</summary>
-
-| Project | What it does |
-|:--|:--|
-| [Outbound personalizer](https://github.com/gabchess/gtm-outbound-personalizer) | Adapts outbound copy to each account segment. |
-| [Objections to content](https://github.com/gabchess/gtm-objections-to-content) | Turns sales-call objections into a content calendar. |
-| [Campaign launcher](https://github.com/gabchess/gtm-campaign-launcher) | Checks lead lists and email sequences before launch. |
-| [Content repurposer](https://github.com/gabchess/gtm-content-repurposer) | Finds relevant material in your published work. |
-| [Campaign analyzer](https://github.com/gabchess/gtm-campaign-analyzer) | Compares campaign results by audience and copy variant. |
-
-</details>
+| Project | What it does | Access |
+|:--|:--|:--|
+| [Content Factory](https://github.com/gabchess/content-factory) | My content engine on Mastra. Claude Code sends it a brief over MCP, it returns a draft & I post every text myself. | Private, invite-only |
+| [contentkit](https://github.com/gabchess/contentkit) | The kitchen of a content factory: 15 agents & 22 skills that plug into any agent runtime. | Private, invite-only |
+| [Thoth](https://github.com/gabchess/thoth) | A writing agent that learns my voice from every draft I pick or reject. A local Llama 3.1 8B writes 24 drafts per round, code filters them & my corrections become its rubric. | Private, invite-only |
+| [Thoth Writer](https://github.com/gabchess/thoth-writer) | Thoth's ML toolkit: LoRA fine-tuning on my writing, quantized llama.cpp serving & blind preference evals in Inspect AI. | Private, invite-only |
+| [Banner engine](https://github.com/gabchess/personalized-banner-engine) | Picks a product a returning shopper viewed & renders a localized 2048x768 hero banner. Next.js, Mastra & Sharp, fully offline. | Private, invite-only |
 
 <a id="custom-designed-ai-harness"></a>
 
@@ -89,23 +44,18 @@ Public repos you can read, run & fork. Scout and Hedwig are MCP servers you can 
 
 An AI harness gives a model the tools, memory and controls to work through a task.
 
-```mermaid
-flowchart LR
-  subgraph Agent
-    Model -- "next step" --> Harness
-    Harness -- "results" --> Model
-  end
-  Harness <--> Tools["Tools and memory"]
-  Evals -. "check behavior" .-> Agent
-```
+<p align="center"><img src="assets/diagrams/agent-harness.png" width="640" alt="Diagram of my agent harness: an orchestrator agent reads the agent-factory rules and briefs a worker agent, the worker loads skills and calls MCP tools, an independent review agent checks one exact commit and sends a verdict back, and Crash Lab tests rule changes"></p>
 
-The model chooses the next step. The harness runs the permitted tools, keeps context and feeds the results back. Evals check how the system behaves.
+The orchestrator routes each task and never builds. Workers load only the rules & skills the task needs. Another agent reviews one exact commit before I hear "done", and Crash Lab tests whether a rule change helps before it lands.
 
 <details>
-<summary>4 private harnesses</summary>
+<summary>7 harnesses</summary>
 
 | Harness | What it does | Access |
 |:--|:--|:--|
+| [Agent Factory](https://github.com/gabchess/agent-factory) | The rules, skills, decisions & checks every agent working for me follows, on any harness. | Open source |
+| [Review Factory](https://github.com/gabchess/review-factory) | Multi-agent code review with deterministic checks, scored on defects the reviewers never saw. | Private, invite-only |
+| [Crash Lab](https://github.com/gabchess/agent-workflow-crash-lab) | Runs variants of one task in fresh sandboxed sessions to test if an instruction change helps or quietly breaks the agent. | Private, invite-only |
 | [HyperBots](https://github.com/gabchess/HyperBots) | A multi-agent setup that coordinates specialist agents for software and marketing work. | Private, invite-only |
 | [OpSec](https://github.com/gabchess/BountyHarness) | Takes security research from code review to QA, PR & PoC. | Private, invite-only |
 | [Video-show](https://github.com/gabchess/video-show) | Runs video production as a gated workflow, with a person approving the final cut. | Private, invite-only |
@@ -118,7 +68,7 @@ The model chooses the next step. The harness runs the permitted tools, keeps con
 An augment packages a workflow for your AI assistant as a plugin or skill folder. I build them for content teams and developers.
 
 <details>
-<summary>6 augments</summary>
+<summary>5 augments</summary>
 
 | Augment | What it does | Access |
 |:--|:--|:--|
@@ -127,9 +77,20 @@ An augment packages a workflow for your AI assistant as a plugin or skill folder
 | [Clipper](https://github.com/gabchess/augments/tree/main/Clipper) | Finds the video, lets you pick the moment, then cuts the clip and writes its posts. | Private, invite-only |
 | [Job scout](https://github.com/gabchess/job-agent-private) | Finds roles that fit, then drafts the outreach for human review. | Private, invite-only |
 | [3Demo](https://github.com/gabchess/knowledge-islands) | Turns a topic into a 3D world you walk through as one offline HTML presentation. | Private, invite-only |
-| [Tixmancer](https://tixmancer.xyz) | An AI agent that hunts secondhand finds within your budget. | In development, with a waitlist |
 
 </details>
+
+## <img src="assets/icons/git-branch.svg" width="22" height="22" alt=""> Open source
+
+Public repos you can read, run & fork.
+
+| Project | What it does | Language | Access |
+|:--|:--|:--|:--|
+| [RealCount](https://github.com/gabchess/realcount) | Finds look-alike followers & the ones who interacted with a creator, in one local graph of 2,000 synthetic X accounts. Agents can query it over MCP. | Python | Open source |
+| [deadcodefix](https://github.com/gabchess/deadcodefix) | Finds what breaks in an AI coding harness after a model or SDK upgrade, and which old workarounds are now safe to delete. | TypeScript | Open source |
+| [Scout](https://github.com/gabchess/scout-onchain) | An MCP server that gives your agent onchain analytics: wallet lookup, PnL and DCA proposals that wait for your approval. | Python | Open source, MIT |
+| [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | Finds the Helius webhook events your log missed, refetches them and writes a backfill you can replay. | Rust | Open source, MIT |
+| [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | Names why a Solana transaction failed: a Rust CLI on Helius, an Anchor program that fails on purpose & a Claude Code skill. | Rust | Open source |
 
 ## <img src="assets/icons/library-big.svg" width="22" height="22" alt=""> Skills
 
@@ -194,6 +155,30 @@ Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Ea
 
 </details>
 
+## <img src="assets/icons/workflow.svg" width="22" height="22" alt=""> Marketing workflows
+
+<a href="https://gabeonchain.com/wallet-wrapped"><img src="assets/products/wallet-wrapped.png" width="260" align="right" alt="Opening screen of Wallet Wrapped 2026 with a penguin mascot"></a>
+
+| Project | What it does |
+|:--|:--|
+| [Prospector](https://github.com/gabchess/prospector) | Researches accounts with sources and prepares a shortlist. A person approves before anything is exported. |
+| [Launch Factory](https://github.com/gabchess/launch-factory) | An AI agent drafts launch assets from release files. Python validates and renders them, and a person approves the claims. |
+| [TAM mapper](https://github.com/gabchess/gtm-tam-mapper) | Maps every account that could buy from you, deduped. |
+| [Wallet Wrapped](https://gabeonchain.com/wallet-wrapped) | Turns a crypto wallet's year into a 13-screen story and a card to share. Built on the Zerion API. MVP demo. |
+
+<details>
+<summary>5 more workflows</summary>
+
+| Project | What it does |
+|:--|:--|
+| [Outbound personalizer](https://github.com/gabchess/gtm-outbound-personalizer) | Adapts outbound copy to each account segment. |
+| [Objections to content](https://github.com/gabchess/gtm-objections-to-content) | Turns sales-call objections into a content calendar. |
+| [Campaign launcher](https://github.com/gabchess/gtm-campaign-launcher) | Checks lead lists and email sequences before launch. |
+| [Content repurposer](https://github.com/gabchess/gtm-content-repurposer) | Finds relevant material in your published work. |
+| [Campaign analyzer](https://github.com/gabchess/gtm-campaign-analyzer) | Compares campaign results by audience and copy variant. |
+
+</details>
+
 ## <img src="assets/icons/pen-line.svg" width="22" height="22" alt=""> Writing
 
 I started with poems and short stories as a teen. Globo found me through my chess blog, and in 2021 I advised the cast of “Um Lugar ao Sol” on chess. Most recently, I wrote for 10+ Web3 brands and ghostwrote for crypto creators & a finance executive. Now I write about all things AI, marketing, and what I learn from building on [my blog](https://gabeonchain.com/blog.html).
@@ -223,6 +208,12 @@ On Immunefi, Quantus paid me for 2 findings: 1 High and 1 Medium. I wrote up a b
 
 At a barbecue, a childhood friend told me his painting studio needed more students. I built a landing page for his studio with local SEO and structured data for search and AI discovery. A few weeks later, demand had grown enough that he had to open a waitlist.
 
+## <img src="assets/icons/circle-pause.svg" width="22" height="22" alt=""> Paused
+
+- **[Maria](https://meetmaria.app):** An iOS app that gives older adults a plain-language second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model.
+- **[Hedwig](https://github.com/gabchess/hedwig):** An open source MCP server that checks an agent's onchain payment against limits before it signs.
+- **[Tixmancer](https://tixmancer.xyz):** An AI agent that hunts secondhand finds within your budget.
+
 ## <img src="assets/icons/package.svg" width="22" height="22" alt=""> Also built
 
 [Clawmanship](https://github.com/gabchess/clawmanship) · [SafeSkill](https://github.com/gabchess/safeskill) · [Grimoire](https://github.com/gabchess/grimoire) · [Solana Ship Gate](https://github.com/gabchess/solana-ship-gate) · [Solana Narrative Tracker](https://github.com/gabchess/solana-narrative-tracker) · [Prediction Pari Market](https://github.com/gabchess/worldcup-pari-market) · [Privacy for Solana](https://github.com/gabchess/kageb) · [Patronus](https://github.com/gabchess/patronus) · [SolGuard](https://github.com/gabchess/solguard) · [Agenthub](https://github.com/gabchess/agenthub) · [E-commerce Data Analysis with pandas](https://github.com/gabchess/ecommerce-sales-analysis) · [WalletBrief for Monad](https://github.com/gabchess/walletbrief-monad)
@@ -233,6 +224,6 @@ At a barbecue, a childhood friend told me his painting studio needed more studen
 
 [Resume](https://gabeonchain.com/resume) · [X](https://x.com/gabe_onchain) · [LinkedIn](https://www.linkedin.com/in/gabeonchain) · [Contact](https://gabeonchain.com/contact.html)
 
-Back to building ⚒️
+Back to building <img src="assets/icons/hammer.svg" width="16" height="16" alt="">
 
 </div>
