@@ -23,8 +23,8 @@ Open to remote roles worldwide and hybrid roles in Rio de Janeiro or São Paulo.
 
 | Path | What I do |
 |:--|:--|
-| [Engineering](https://gabeonchain.com/engineering) · AI Engineer, Forward Deployed Engineer & Product Engineer | I help teams work better with AI, from finding the problem to building the fix with AI agents, MCP servers & evals, and bringing people along. |
-| [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer, Marketer & Writer | I shape brand narrative & write it everywhere: ghostwriting, content marketing, socials, launches, product education & SEO/AEO. |
+| [Engineering](https://gabeonchain.com/engineering) · AI Engineer, Forward Deployed Engineer & Product Engineer | I build AI agents, workflows, software factories, systems to help teams work better with AI, saving time and cost. |
+| [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer, Marketer & Writer | I research, shape the strategy and narrative & repeat a few big ideas in a hundred diff. ways to tell those same stories. |
 
 How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
 
@@ -34,11 +34,11 @@ How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creat
 |:--|:--|:--|
 | [Content Factory](https://github.com/gabchess/content-factory) | A content engine that turns one brief into a draft I approve before anything posts. TypeScript, Mastra & MCP. | Private, invite-only |
 | [contentkit](https://github.com/gabchess/contentkit) | A kit of content agents & skills that any agent runtime can load to write on brand. Node.js, Python & JSON Schema. | Private, invite-only |
-| [Thoth](https://github.com/gabchess/thoth) | A writing agent that learns my voice from every draft I pick or reject. Python, Llama 3.1 8B & llama.cpp. | Private, invite-only |
-| [Thoth Writer](https://github.com/gabchess/thoth-writer) | The ML toolkit that fine-tunes Thoth on my writing and checks it in blind preference evals. Python, LoRA, llama.cpp & Inspect AI. | Private, invite-only |
-| [Banner engine](https://github.com/gabchess/personalized-banner-engine) | A banner engine that shows each returning shopper a hero banner for a product they already viewed. Next.js, Mastra & Sharp. | Private, invite-only |
-| [Maria](https://meetmaria.app) | An iOS app that gives older adults a plain-language second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model. | iOS app |
-| [Tixmancer](https://tixmancer.xyz) | An AI agent that hunts secondhand finds within your budget. TypeScript, Vercel AI SDK, Coinbase CDP & x402. | Web app |
+| [Thoth](https://github.com/gabchess/thoth) | A local model trained to write in my voice. Python, Llama 3.1 8B & llama.cpp. | Private, invite-only |
+| [Thoth Writer](https://github.com/gabchess/thoth-writer) | The ML toolkit that fine-tunes my local model and tests it with blind preference evals. Python, LoRA, llama.cpp & Inspect AI. | Private, invite-only |
+| [Banner engine](https://github.com/gabchess/personalized-banner-engine) | Shows returning shoppers a hero banner for a product they looked at & suggests related ones. Next.js, Mastra & Sharp. | Private, invite-only |
+| [Maria](https://meetmaria.app) | An iOS app that gives older adults a second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model. | iOS app |
+| [Tixmancer](https://tixmancer.xyz) | An AI agent that hunts secondhand finds within your budget like a garage sale flipper. TypeScript, Vercel AI SDK, Coinbase CDP & x402. | Web app |
 
 <a id="custom-designed-ai-harness"></a>
 
