@@ -28,7 +28,7 @@ Open to remote roles worldwide and hybrid roles in Rio de Janeiro or São Paulo.
 
 How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
 
-## <img src="assets/icons/hammer.svg" width="22" height="22" alt=""> Building now
+## <img src="assets/icons/app-window.svg" width="22" height="22" alt=""> Apps & products
 
 | Project | What it does | Access |
 |:--|:--|:--|
@@ -37,6 +37,8 @@ How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creat
 | [Thoth](https://github.com/gabchess/thoth) | A writing agent that learns my voice from every draft I pick or reject. A local Llama 3.1 8B writes 24 drafts per round, code filters them & my corrections become its rubric. | Private, invite-only |
 | [Thoth Writer](https://github.com/gabchess/thoth-writer) | Thoth's ML toolkit: LoRA fine-tuning on my writing, quantized llama.cpp serving & blind preference evals in Inspect AI. | Private, invite-only |
 | [Banner engine](https://github.com/gabchess/personalized-banner-engine) | Picks a product a returning shopper viewed & renders a localized 2048x768 hero banner. Next.js, Mastra & Sharp, fully offline. | Private, invite-only |
+| [Maria](https://meetmaria.app) | An iOS app that gives older adults a plain-language second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model. | iOS app |
+| [Tixmancer](https://tixmancer.xyz) | An AI agent that hunts secondhand finds within your budget. | Web app |
 
 <a id="custom-designed-ai-harness"></a>
 
@@ -53,7 +55,7 @@ The orchestrator routes each task and never builds. Workers load only the rules 
 
 | Harness | What it does | Access |
 |:--|:--|:--|
-| [Agent Factory](https://github.com/gabchess/agent-factory) | The rules, skills, decisions & checks every agent working for me follows, on any harness. | Open source |
+| [Agent Factory](https://github.com/gabchess/agent-factory) | The rules, skills, decisions & checks every agent working for me follows, on any harness. | Private, invite-only |
 | [Review Factory](https://github.com/gabchess/review-factory) | Multi-agent code review with deterministic checks, scored on defects the reviewers never saw. | Private, invite-only |
 | [Crash Lab](https://github.com/gabchess/agent-workflow-crash-lab) | Runs variants of one task in fresh sandboxed sessions to test if an instruction change helps or quietly breaks the agent. | Private, invite-only |
 | [HyperBots](https://github.com/gabchess/HyperBots) | A multi-agent setup that coordinates specialist agents for software and marketing work. | Private, invite-only |
@@ -88,6 +90,7 @@ Public repos you can read, run & fork.
 |:--|:--|:--|:--|
 | [RealCount](https://github.com/gabchess/realcount) | Finds look-alike followers & the ones who interacted with a creator, in one local graph of 2,000 synthetic X accounts. Agents can query it over MCP. | Python | Open source |
 | [deadcodefix](https://github.com/gabchess/deadcodefix) | Finds what breaks in an AI coding harness after a model or SDK upgrade, and which old workarounds are now safe to delete. | TypeScript | Open source |
+| [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against limits before it signs. | JavaScript, TypeScript | Open source, MIT |
 | [Scout](https://github.com/gabchess/scout-onchain) | An MCP server that gives your agent onchain analytics: wallet lookup, PnL and DCA proposals that wait for your approval. | Python | Open source, MIT |
 | [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | Finds the Helius webhook events your log missed, refetches them and writes a backfill you can replay. | Rust | Open source, MIT |
 | [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | Names why a Solana transaction failed: a Rust CLI on Helius, an Anchor program that fails on purpose & a Claude Code skill. | Rust | Open source |
@@ -98,25 +101,16 @@ Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Ea
 
 | Skill | What it does |
 |:--|:--|
-| [gabe-voice](https://github.com/gabchess/skills/tree/main/skills/disciplines/gabe-voice) | My writing rules for agents. |
+| [launch-factory](https://github.com/gabchess/skills/tree/main/skills/marketing/launch-factory) | Picks the product change worth announcing and writes six launch drafts, each traced to its source, for a person to publish. |
 | [review-change](https://github.com/gabchess/skills/tree/main/skills/reviews/review-change) | Reviews against the repo's standards and once against the task, and returns a verdict for each. |
 | [crash-lab](https://github.com/gabchess/skills/tree/main/skills/quality/crash-lab) | Tests whether an edit to an agent's instructions improves its work or quietly breaks it, in fresh sandboxed sessions. |
 | [3d-cinematic-website](https://github.com/gabchess/skills/tree/main/skills/websites/3d-cinematic-website) | Turns one page of your site into a cinematic scroll scene, approved before anything else is built. |
 
 <details>
-<summary>17 more skills</summary>
-
-**Harnesses**
-
-- [join-factory](https://github.com/gabchess/skills/tree/main/skills/harnesses/join-factory): Points a harness at my shared agent rules, links these skills into it and proves it loads them.
-
-**Learning**
-
-- [teach-gabe](https://github.com/gabchess/skills/tree/main/skills/learning/teach-gabe): Teaches me a concept or workflow as one short HTML lesson with every claim sourced, or quizzes me on why we made a decision.
+<summary>14 more skills</summary>
 
 **Marketing**
 
-- [launch-factory](https://github.com/gabchess/skills/tree/main/skills/marketing/launch-factory): Picks the product change worth announcing and writes six launch drafts, each traced to its source, for a person to publish.
 - [prospector](https://github.com/gabchess/skills/tree/main/skills/marketing/prospector): Researches B2B accounts into a checked lead shortlist, or recommends the next move on an open deal. It never sends a message.
 - [tam-mapper](https://github.com/gabchess/skills/tree/main/skills/marketing/tam-mapper): Merges company-list exports into one deduped TAM scored against your ICP, and names every dropped account with its reason.
 
@@ -207,12 +201,6 @@ On Immunefi, Quantus paid me for 2 findings: 1 High and 1 Medium. I wrote up a b
 ## <img src="assets/icons/globe.svg" width="22" height="22" alt=""> SEO/AEO/GEO
 
 At a barbecue, a childhood friend told me his painting studio needed more students. I built a landing page for his studio with local SEO and structured data for search and AI discovery. A few weeks later, demand had grown enough that he had to open a waitlist.
-
-## <img src="assets/icons/circle-pause.svg" width="22" height="22" alt=""> Paused
-
-- **[Maria](https://meetmaria.app):** An iOS app that gives older adults a plain-language second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model.
-- **[Hedwig](https://github.com/gabchess/hedwig):** An open source MCP server that checks an agent's onchain payment against limits before it signs.
-- **[Tixmancer](https://tixmancer.xyz):** An AI agent that hunts secondhand finds within your budget.
 
 ## <img src="assets/icons/package.svg" width="22" height="22" alt=""> Also built
 
