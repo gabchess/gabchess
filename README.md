@@ -151,7 +151,10 @@ Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Ea
 
 ## <img src="assets/icons/workflow.svg" width="22" height="22" alt=""> Marketing workflows
 
-<a href="https://gabeonchain.com/wallet-wrapped"><img src="assets/products/wallet-wrapped.png" width="260" align="right" alt="Opening screen of Wallet Wrapped 2026 with a penguin mascot"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/diagrams/marketing-workflow-dark.png">
+  <img src="assets/diagrams/marketing-workflow-light.png" width="100%" alt="A brief goes to an orchestration loop, then an agent, an MCP tool, an authenticated API and a database, and comes back as a result">
+</picture>
 
 | Project | What it does |
 |:--|:--|
