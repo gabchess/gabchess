@@ -155,12 +155,12 @@ Public repos you can read, run & fork.
 
 | Project | What it does | Language | Access |
 |:--|:--|:--|:--|
-| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Neo4j | Open source |
-| [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript | Open source |
-| [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against your limits before it signs. | JavaScript, TypeScript | Open source, MIT |
+| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Neo4j, TanStack Start | Open source |
+| [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript, Vercel AI SDK, Firecrawl, Next.js | Open source |
+| [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against your limits before it signs. | TypeScript, Node.js, MCP SDK | Open source, MIT |
 | [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python, x404, Web3 | Open source, MIT |
-| [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | A CLI that finds the Helius webhook events your app missed and writes a backfill you can replay. Helius API. | Rust | Open source, MIT |
-| [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | A debugger that names why a Solana transaction failed. Helius, Anchor & a Claude Code skill. | Rust | Open source |
+| [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | A CLI that finds the Helius webhook events your app missed and writes a backfill you can replay. Helius API. | Rust, Helius RPC, clap | Open source, MIT |
+| [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | A debugger that names why a Solana transaction failed. Helius, Anchor & a Claude Code skill. | Rust, Helius RPC, Anchor | Open source |
 
 ## <img src="assets/icons/workflow.svg" width="22" height="22" alt=""> Marketing workflows
 
