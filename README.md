@@ -155,7 +155,7 @@ Public repos you can read, run & fork.
 
 | Project | What it does | Language | Access |
 |:--|:--|:--|:--|
-| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Relate, TanStack Start | Open source |
+| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Neo4j, TanStack Start | Open source |
 | [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript, Vercel AI SDK, Firecrawl, Next.js | Open source |
 | [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against your limits before it signs. | TypeScript, Node.js, MCP SDK | Open source, MIT |
 | [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python, x404, Web3 | Open source, MIT |
