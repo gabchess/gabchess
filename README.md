@@ -60,7 +60,7 @@ The orchestrator routes each task and never builds. Workers load only the rules 
 | [Crash Lab](https://github.com/gabchess/agent-workflow-crash-lab) | A test lab that shows whether an instruction change makes a coding agent better or quietly breaks it. TypeScript & Docker. | Private, invite-only |
 | [HyperBots](https://github.com/gabchess/HyperBots) | A team of specialist agents for software & marketing work. Python, TypeScript & shell. | Private, invite-only |
 | [OpSec](https://github.com/gabchess/BountyHarness) | A security research harness that takes a finding from code review to a PoC I submit. Python, Solidity & shell. | Private, invite-only |
-| [Video-show](https://github.com/gabchess/video-show) | A video production workflow where a person approves the final cut before it ships. Python & HyperFrames. | Private, invite-only |
+| [Video-show](https://github.com/gabchess/video-show) | A video production workflow where a person approves the final cut before it ships. HyperFrames, Python & FFmpeg. | Private, invite-only |
 | [Product Machine](https://github.com/Maquina-de-Produtos) | A product engine that creates, sells & upsells low-ticket products end to end. | Private, invite-only |
 
 </details>
@@ -144,7 +144,7 @@ Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Ea
 | [Designer](https://github.com/gabchess/cinematic-site-builder) | A site builder that turns a brief into an animated [portfolio site](https://gabeonchain.com/) with SEO & AEO built in. JavaScript, CSS & Playwright. | Private, invite-only |
 | [Researcher](https://github.com/gabchess/augments/tree/main/Researcher) | A research assistant that answers a question and keeps full sources, previews & guesses apart, so you know what to trust. | Private, invite-only |
 | [Clipper](https://github.com/gabchess/augments/tree/main/Clipper) | A clipping assistant that cuts the moment you pick from a video and writes its posts. | Private, invite-only |
-| [Job scout](https://github.com/gabchess/job-agent-private) | A daily scout that finds roles that fit and drafts the outreach for my review. Python. | Private, invite-only |
+| [Job scout](https://github.com/gabchess/job-agent-private) | A daily scout that finds roles that fit and drafts the outreach for my review. Python, Claude Code & Firecrawl. | Private, invite-only |
 | [3Demo](https://github.com/gabchess/knowledge-islands) | A presentation builder that turns a topic into a 3D world you walk through. JavaScript, CSS & HTML. | Private, invite-only |
 
 </details>
@@ -172,8 +172,8 @@ Public repos you can read, run & fork.
 | Project | What it does |
 |:--|:--|
 | [Prospector](https://github.com/gabchess/prospector) | A B2B lead tool that researches accounts into a sourced shortlist a person approves. TypeScript & MCP. |
-| [Launch Factory](https://github.com/gabchess/launch-factory) | A launch kit that turns one release into launch assets where every claim quotes its source. Python. |
-| [TAM mapper](https://github.com/gabchess/gtm-tam-mapper) | Maps every account that could buy from you, deduped & tiered. Python. |
+| [Launch Factory](https://github.com/gabchess/launch-factory) | A launch kit that turns one release into launch assets where every claim quotes its source. Claude Code, JavaScript & Python. |
+| [TAM mapper](https://github.com/gabchess/gtm-tam-mapper) | Maps every account that could buy from you, deduped & tiered. Python, Claude Code & CSV. |
 | [Wallet Wrapped](https://gabeonchain.com/wallet-wrapped) | A year in review that turns a crypto wallet's year into a story & a card to share. MVP demo on the Zerion API. |
 
 <details>
@@ -181,11 +181,11 @@ Public repos you can read, run & fork.
 
 | Project | What it does |
 |:--|:--|
-| [Outbound personalizer](https://github.com/gabchess/gtm-outbound-personalizer) | Adapts one outbound copy doc to every account segment. Python. |
-| [Objections to content](https://github.com/gabchess/gtm-objections-to-content) | Turns sales-call objections into a content calendar that answers them. Python. |
-| [Campaign launcher](https://github.com/gabchess/gtm-campaign-launcher) | Checks lead lists, copy & email sequences before a campaign goes out. Python. |
-| [Content repurposer](https://github.com/gabchess/gtm-content-repurposer) | Indexes everything you've published so you find what worked before you post. Python. |
-| [Campaign analyzer](https://github.com/gabchess/gtm-campaign-analyzer) | A weekly report on which audiences & copy variants get replies. Python. |
+| [Outbound personalizer](https://github.com/gabchess/gtm-outbound-personalizer) | Adapts one outbound copy doc to every account segment. Python, Claude Code & CSV. |
+| [Objections to content](https://github.com/gabchess/gtm-objections-to-content) | Turns sales-call objections into a content calendar that answers them. Python, Claude Code & Markdown. |
+| [Campaign launcher](https://github.com/gabchess/gtm-campaign-launcher) | Checks lead lists, copy & email sequences before a campaign goes out. Python, Claude Code & JSON. |
+| [Content repurposer](https://github.com/gabchess/gtm-content-repurposer) | Indexes everything you've published so you find what worked before you post. Python, Claude Code & Markdown. |
+| [Campaign analyzer](https://github.com/gabchess/gtm-campaign-analyzer) | A weekly report on which audiences & copy variants get replies. Python, Claude Code & CSV. |
 
 </details>
 
