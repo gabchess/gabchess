@@ -153,7 +153,7 @@ Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Ea
 
 Public repos you can read, run & fork.
 
-| Project | What it does | Language | Access |
+| Project | What it does | Stack | Access |
 |:--|:--|:--|:--|
 | [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Neo4j, TanStack Start | Open source |
 | [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript, Vercel AI SDK, Firecrawl, Next.js | Open source |
