@@ -36,7 +36,7 @@ How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creat
 | [contentkit](https://github.com/gabchess/contentkit) | A kit of content agents & skills that any agent runtime can load to write on brand. Node.js, Python & JSON Schema. | Private, invite-only |
 | [Thoth](https://github.com/gabchess/thoth) | A local model trained to write in my voice. Python, Llama 3.1 8B & llama.cpp. | Private, invite-only |
 | [Thoth Writer](https://github.com/gabchess/thoth-writer) | The ML toolkit that fine-tunes my local model and tests it with blind preference evals. Python, LoRA, llama.cpp & Inspect AI. | Private, invite-only |
-| [Banner engine](https://github.com/gabchess/personalized-banner-engine) | Shows returning shoppers a hero banner for a product they looked at & suggests related ones. Next.js, Mastra & Sharp. | Private, invite-only |
+| [Banner factory](https://github.com/gabchess/personalized-banner-engine) | Shows returning shoppers a hero banner for a product they looked at & suggests related ones. Next.js, Mastra & Sharp. | Private, invite-only |
 | [Maria](https://meetmaria.app) | An iOS app that gives older adults a second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model. | iOS app |
 | [Tixmancer](https://tixmancer.xyz) | An AI agent that hunts secondhand finds within your budget like a garage sale flipper. TypeScript, Vercel AI SDK, Coinbase CDP & x402. | Web app |
 
@@ -155,10 +155,10 @@ Public repos you can read, run & fork.
 
 | Project | What it does | Language | Access |
 |:--|:--|:--|:--|
-| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python | Open source |
+| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Neo4j | Open source |
 | [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript | Open source |
 | [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against your limits before it signs. | JavaScript, TypeScript | Open source, MIT |
-| [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python | Open source, MIT |
+| [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python, x404, Web3 | Open source, MIT |
 | [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | A CLI that finds the Helius webhook events your app missed and writes a backfill you can replay. Helius API. | Rust | Open source, MIT |
 | [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | A debugger that names why a Solana transaction failed. Helius, Anchor & a Claude Code skill. | Rust | Open source |
 
