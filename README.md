@@ -172,7 +172,7 @@ Public repos you can read, run & fork.
 | Project | What it does |
 |:--|:--|
 | [Prospector](https://github.com/gabchess/prospector) | A B2B lead tool that researches accounts into a sourced shortlist a person approves. TypeScript & MCP. |
-| [Launch Factory](https://github.com/gabchess/launch-factory) | A launch kit that turns one release into launch assets where every claim quotes its source. Claude Code, HTML & Python. |
+| [Launch Factory](https://github.com/gabchess/launch-factory) | A launch kit that turns one release into launch assets where every claim quotes its source. Claude Code, JavaScript & Python. |
 | [TAM mapper](https://github.com/gabchess/gtm-tam-mapper) | Maps every account that could buy from you, deduped & tiered. Python, Claude Code & CSV. |
 | [Wallet Wrapped](https://gabeonchain.com/wallet-wrapped) | A year in review that turns a crypto wallet's year into a story & a card to share. MVP demo on the Zerion API. |
 
