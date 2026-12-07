@@ -10,7 +10,7 @@ Before that I spent 15 years somewhere between why it matters and how it works i
 
 In 2026 I finished an MBA in applied AI software engineering at UniPDS (480 hours): AI systems architecture, MCP, autonomous agents, fine-tuning (LoRA, PEFT), AI security & governance.
 
-Stack: Python, TypeScript, Node.js, Fastify, Rust, PyTorch, pandas, MCP, LLM evals, RAG, Claude Code, AWS, SQL, MongoDB, React, Next.js, Vite.
+Stack: Python, TypeScript, Node.js, Fastify, Rust, PyTorch, pandas, MCP, LLM evals, RAG, Claude Code, AWS, SQL, MongoDB, React, Next.js, Vite, Claude code, Fx, Pi, Agents SDK, Databases. 
 
 Open to remote roles worldwide and hybrid roles in Rio de Janeiro or São Paulo. [Resume](https://gabeonchain.com/resume) · [Book a call](https://calendly.com/gavafotos/30min)
 
@@ -32,7 +32,7 @@ How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creat
 
 | Project | What it does | Access |
 |:--|:--|:--|
-| [Content Factory](https://github.com/gabchess/content-factory) | A content engine that turns one brief into a draft I approve before anything posts. TypeScript, Mastra & MCP. | Private, invite-only |
+| [Content Factory](https://github.com/gabchess/content-factory) | Built a multi-agent self-improving content engine separating frontend & orchestration (Dust) from backend & an external Python MCP content layer on Railway + PostgreSQL with 18 forced RLS. Designed with revision-pinned human approval gates, telemetry, and custom Tinker LoRA to match the brand voice, plus adversarial review, evals & security measures included in the final handoff. | Private, invite-only |
 | [contentkit](https://github.com/gabchess/contentkit) | A kit of content agents & skills that any agent runtime can load to write on brand. Node.js, Python & JSON Schema. | Private, invite-only |
 | [Thoth](https://github.com/gabchess/thoth) | A local model trained to write in my voice. Python, Llama 3.1 8B & llama.cpp. | Private, invite-only |
 | [Thoth Writer](https://github.com/gabchess/thoth-writer) | The ML toolkit that fine-tunes my local model and tests it with blind preference evals. Python, LoRA, llama.cpp & Inspect AI. | Private, invite-only |
