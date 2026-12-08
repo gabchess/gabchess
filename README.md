@@ -23,7 +23,7 @@ Open to remote worldwide. [Hire FDE](https://gabeonchain.com/hire-forward-deploy
 
 | Path | What I do |
 |:--|:--|
-| [Engineering](https://gabeonchain.com/engineering) · Forward Deployed Engineer | I embed with teams to scope customer workflows inside production repos and ship MCP servers or RAG pipelines with policy guardrails, verified by deterministic evals, eval suites (inspect-ai, RAGAS), and human checkpoints. |
+| [Engineering](https://gabeonchain.com/engineering) · Forward Deployed Engineer | I embed with teams to scope customer workflows inside production repos and ship MCP servers or RAG pipelines with policy guardrails, verified by deterministic evals, inspect-ai, RAGAS, and human checkpoints. |
 | [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer | I combine technical positioning with product education (92% of active allocators moved across 260 wallets at Octant), then build SEO/AEO (llms.txt, text/markdown) and GTM workflows that bring in demos and pipeline. |
 
 How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
