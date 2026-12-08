@@ -6,11 +6,11 @@
 
 Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build verifiable AI agent systems with deterministic evals and human checkpoints.
 
-Before AI engineering I spent 15 years in marketing, including 6 years with Web3 teams (Octant, Chainlink Labs, Ankr) where my marketing work generated 25M+ impressions and 10K+ inbound applications.
+Across 15 years in marketing and 6 years with Web3 teams (Octant, Ankr, Chainlink Labs, and freelance clients), my work generated 25M+ impressions and 10K+ inbound applications.
 
 In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
 
-**Core stack:** TypeScript, Python, Next.js, Node.js, Fastify, Rust, React Native, Mastra, MCP, context engineering, agent harnesses, deterministic evals (inspect-ai, RAGAS), AI governance, guardrails, LoRA/PEFT, llama.cpp, PyTorch, TensorFlow, SQL, PostgreSQL (RLS), Docker.
+**Core stack:** TypeScript, Python, Next.js, Node.js, Rust, React Native, Mastra, MCP, context engineering, agent harnesses, deterministic evals (inspect-ai, RAGAS), AI governance, guardrails, LoRA/PEFT, llama.cpp, PyTorch, TensorFlow, SQL, PostgreSQL (RLS), Docker.
 
 Open to remote worldwide. [Hire FDE](https://gabeonchain.com/hire-forward-deployed-engineer) · [Hire Marketing](https://gabeonchain.com/hire-marketing-engineer) · [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-Resume.pdf) · [Book a call](https://calendly.com/gabchess)
 
@@ -41,11 +41,11 @@ How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creat
 
 | Project | What it does | Access |
 |:--|:--|:--|
-| [Content Factory](https://github.com/gabchess/content-factory) | Built a multi-agent content engine with human approval gates, adversarial review, evals, and policy compliance checks. Dust, Python MCP, Railway, PostgreSQL (18 forced RLS) & Tinker LoRA. | Production/private source |
-| [contentkit](https://github.com/gabchess/contentkit) | A kit of content agents & skills that any agent runtime can load to write on brand. Node.js, Python & JSON Schema. | Production/private source |
+| [Content Factory](https://github.com/gabchess/content-factory) | A multi-agent content engine with human approval gates, adversarial review, evals, and policy compliance checks. Dust, Python MCP, Railway, PostgreSQL (18 forced RLS) & Tinker LoRA. | Private, invite-only |
+| [contentkit](https://github.com/gabchess/contentkit) | A kit of content agents & skills that any agent runtime can load to write on brand. Node.js, Python & JSON Schema. | Private, invite-only |
 | [Thoth](https://github.com/gabchess/thoth) | A local model trained to write in my voice. Python, Llama 3.1 8B & llama.cpp. | Private, invite-only |
 | [Thoth Writer](https://github.com/gabchess/thoth-writer) | The ML toolkit that fine-tunes my local model and tests it with blind preference evals. Python, LoRA, llama.cpp & inspect-ai. | Private, invite-only |
-| [Banner Factory](https://github.com/gabchess/personalized-banner-engine) | Shows returning shoppers a hero banner for a product they looked at & suggests related ones. Next.js, Mastra & Sharp. | Production/private source |
+| [Banner Factory](https://github.com/gabchess/personalized-banner-engine) | Shows returning shoppers a hero banner for a product they looked at & suggests related ones. Next.js, Mastra & Sharp. | Private, invite-only |
 | [Maria](https://meetmaria.app) | An iOS app that gives older adults a plain-language second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model. | iOS app |
 | [Tixmancer](https://tixmancer.xyz) | An AI agent that hunts secondhand finds within your budget like a garage sale flipper. TypeScript, Vercel AI SDK, Coinbase CDP & x402. | Web app |
 
