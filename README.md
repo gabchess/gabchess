@@ -23,8 +23,8 @@ Open to remote worldwide. [Hire FDE](https://gabeonchain.com/hire-forward-deploy
 
 | Path | What I do |
 |:--|:--|
-| [Engineering](https://gabeonchain.com/engineering) · Forward Deployed Engineer | I embed with teams to scope customer workflows inside production repos and ship MCP servers, RAG pipelines, or policy guardrails backed by deterministic evals (inspect-ai, RAGAS) and human checkpoints. |
-| [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer | I pair customer discovery with technical positioning and product education (92% organic allocator migration at Octant), then build SEO/AEO (llms.txt, text/markdown) and GTM workflows that bring in demos and pipeline. |
+| [Engineering](https://gabeonchain.com/engineering) · Forward Deployed Engineer | I embed with teams to scope customer workflows inside production repos and ship MCP servers or RAG pipelines with policy guardrails, verified by deterministic evals (inspect-ai, RAGAS) and human checkpoints. |
+| [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer | I combine technical positioning with product education (92% organic allocator migration at Octant), then build SEO/AEO (llms.txt, text/markdown) and GTM workflows that bring in demos and pipeline. |
 
 How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
 
@@ -33,9 +33,9 @@ How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creat
 | Proof package | Stack & focus | Evidence | Access |
 |:--|:--|:--|:--|
 | [Hedwig](https://github.com/gabchess/hedwig) · [Case study](https://gabeonchain.com/work/hedwig) | TypeScript, Node.js, MCP SDK, AI governance, policy compliance, deterministic guardrails | 57/57 deterministic payment evals with denied-action traces | Open source, MIT |
-| [Launch Factory](https://github.com/gabchess/launch-factory) · [Case study](https://gabeonchain.com/work/launch-factory) | Claude Code plugin, Cowork skill, JavaScript, Python, claim-verification evals | Numbered source claims with "Not traced" checks and human signoff | Open source, MIT |
-| [Banner Factory](https://gabeonchain.com/work/banner-factory) | Next.js, TypeScript, Mastra, Sharp, deterministic fallback | 1,578 of 2,824 sampled catalog seeds resolved in offline diagnostic; sanitized fixtures | Sanitized case study |
-| [Crash Lab & Thoth Eval](https://gabeonchain.com/work/crash-lab) | TypeScript, Docker (Crash Lab); Python, LoRA/PEFT, llama.cpp, RAGAS, inspect-ai (Thoth) | 19 of 20 agent false passes caught by held-out checks (excuse-contagion, 2026-11-21) | Synthetic public pack |
+| [Launch Factory](https://github.com/gabchess/launch-factory) · [Case study](https://gabeonchain.com/work/launch-factory) | Claude Code plugin, Cowork skill, JavaScript, Python, claim-verification checks | Numbered source claims with "Not traced" checks and human signoff | Open source, MIT |
+| [Banner Factory](https://gabeonchain.com/work/banner-factory) | Next.js, TypeScript, Mastra, Sharp, deterministic fallback | 1,578 of 2,824 sampled catalog seeds resolved in offline diagnostic with image stubs; sanitized fixtures | Sanitized case study |
+| [Crash Lab & Thoth Eval](https://gabeonchain.com/work/crash-lab) | TypeScript, Docker (Crash Lab); Python, LoRA/PEFT, llama.cpp, RAGAS, inspect-ai (Thoth) | 19 of 20 float-helper runs were false passes, all caught by held-out checks (excuse-contagion, 2026-11-21) | Synthetic public pack |
 
 ## <img src="assets/icons/app-window.svg" width="22" height="22" alt=""> Apps & products
 
