@@ -4,13 +4,13 @@
 
 <a href="https://gabeonchain.com"><img src="assets/github-banner.png" width="100%" alt="Pixel art of a person working at a desk"></a>
 
-Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer** based in Rio de Janeiro, Brazil (UTC-3, overlapping US East Coast and European hours). Since Feb 2025 I ship production AI agent systems end to end: harness engineering, context engineering, Model Context Protocol (MCP) servers, RAG on customer data, LLM guardrails, deterministic evals (`inspect-ai`, `RAGAS`), and local LoRA fine-tuning (`llama.cpp`).
+Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer** who ships verifiable AI systems end to end, pairing harness engineering, context engineering, and deterministic evals with 15 years of product growth and technical writing.
 
-Before that I spent 15 years in product growth, positioning, technical education, SEO/AEO, and executive ghostwriting (including 6 years with Web3 teams like Octant, Chainlink Labs, and Ankr: 25M+ impressions and 10K+ inbound applications). In 2026 I completed a 480-hour MBA in Applied AI Software Engineering at UniPDS (AI systems architecture, MCP, autonomous agents, LoRA/PEFT, AI security and governance).
+Before AI engineering I spent 15 years in marketing (including 6 years with Web3 teams like Octant, Chainlink Labs, and Ankr: 25M+ impressions and 10K+ inbound applications). In 2026 I completed a 480-hour MBA in Applied AI Software Engineering at UniPDS.
 
-**Core FDE Stack:** Python, TypeScript, Node.js, Fastify, Rust, React Native, Next.js, MCP, Context & Harness Engineering, RAG (`RAGAS`), LLM Evals (`inspect-ai`), Prompt-Injection Guardrails, LoRA/PEFT, `llama.cpp` (`GGUF`), `PyTorch`, TensorFlow, SQL, and PostgreSQL (RLS).
+**Core Stack:** TypeScript, Python, Next.js, Node.js, Fastify, Rust, React Native, Mastra, MCP, Context Engineering, Agent Harnesses, Deterministic Evals (`inspect-ai`, `RAGAS`), AI Governance & Policy Compliance, Guardrails, LoRA/PEFT, `llama.cpp`, `PyTorch`, TensorFlow, SQL, PostgreSQL (RLS), Docker.
 
-Available **remote worldwide from Brazil** (hybrid in Rio de Janeiro or São Paulo). [Hire FDE](https://gabeonchain.com/hire-forward-deployed-engineer) · [Hire Marketing](https://gabeonchain.com/hire-marketing-engineer) · [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-Resume.pdf) · [Book a call](https://calendly.com/gabchess)
+Open to remote worldwide. [Hire FDE](https://gabeonchain.com/hire-forward-deployed-engineer) · [Hire Marketing](https://gabeonchain.com/hire-marketing-engineer) · [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-Resume.pdf) · [Book a call](https://calendly.com/gabchess)
 
 <a href="https://gabeonchain.com/engineering"><img alt="Engineering" src="https://img.shields.io/badge/-Engineering-1e3a4c?style=for-the-badge&labelColor=1e3a4c&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzkxYjBjNCIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 <a href="https://gabeonchain.com/marketing"><img alt="Marketing" src="https://img.shields.io/badge/-Marketing-29261f?style=for-the-badge&labelColor=29261f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2VmYjc3ZSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
@@ -19,18 +19,27 @@ Available **remote worldwide from Brazil** (hybrid in Rio de Janeiro or São Pau
 
 </div>
 
-| Path | FDE Engagement Fit |
+| Path | FDE & GTM Scope |
 |:--|:--|
-| [Engineering](https://gabeonchain.com/engineering) · **Forward Deployed Engineer** & **Product Engineer** | I work inside customer data and repos to discover bottlenecks, prototype with coding agents in days, prove value with evals (`inspect-ai`, `RAGAS`), harden LLM guardrails and human-in-the-loop stops, and ship to production. |
-| [Marketing](https://gabeonchain.com/marketing) · **Marketing Engineer**, Marketer & Writer | I combine customer discovery, positioning, product education (`92%` organic allocator migration at Octant), SEO/AEO (`llms.txt`, `text/markdown`), and agentic GTM workflows to turn shipped software into qualified conversations. |
+| [Engineering](https://gabeonchain.com/engineering) · **Forward Deployed Engineer** | Embed with teams to scope workflows, build MCP servers and RAG pipelines, prove value with deterministic evals (`inspect-ai`, `RAGAS`), enforce policy compliance and human-in-the-loop checkpoints, and ship to production. |
+| [Marketing](https://gabeonchain.com/marketing) · **Marketing Engineer** | Pair customer discovery, positioning, product education (`92%` organic allocator migration at Octant), SEO/AEO (`llms.txt`, `text/markdown`), and agentic GTM workflows to turn shipped software into revenue conversations. |
 
 How I work: [When to hire (FDE)](https://gabeonchain.com/hire-forward-deployed-engineer) · [When to hire (Marketing)](https://gabeonchain.com/hire-marketing-engineer) · [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
+
+## Public Proof Packages
+
+| Proof Package | Stack & Focus | Inspectable Evidence | Access |
+|:--|:--|:--|:--|
+| [Hedwig](https://github.com/gabchess/hedwig) · [Case study](https://gabeonchain.com/work/hedwig) | `TypeScript`, `Fastify`, MCP server, AI governance, policy compliance, deterministic guardrails | `57/57` deterministic evals, denied-action traces, explicit gate boundaries | Public MIT |
+| [Launch Factory](https://github.com/gabchess/launch-factory) · [Case study](https://gabeonchain.com/work/launch-factory) | Claude Code plugin, Cowork skill, claim-verification evals | Numbered source claims, `"Not traced"` check, enforced human approval | Public MIT |
+| [Banner Factory](https://gabeonchain.com/work/banner-factory) | `Next.js`, `TypeScript`, `Mastra`, `Sharp`, deterministic fallback | `1,578 / 2,824` catalog audit, sanitized case study with original fixtures | Sanitized case study |
+| [Crash Lab / Thoth Eval](https://gabeonchain.com/work/crash-lab) | `Python`, `LoRA/PEFT`, `llama.cpp`, `RAGAS`, `inspect-ai`, adversarial reviews | `excuse-contagion` `19/20` continuous regression baseline & held-out checks | Synthetic public pack |
 
 ## <img src="assets/icons/app-window.svg" width="22" height="22" alt=""> Apps & production systems
 
 | Project | What it does (FDE lifecycle & proof) | Access |
 |:--|:--|:--|
-| [Content Factory](https://github.com/gabchess/content-factory) | Multi-agent content engine separating frontend and orchestration (Dust) from a Python MCP layer on Railway + PostgreSQL with 18 forced RLS, revision-pinned human approval stops, telemetry, custom Tinker LoRA, adversarial review, evals, and security checks. | Private, invite-only |
+| [Content Factory](https://github.com/gabchess/content-factory) | Multi-agent content engine separating frontend and orchestration (Dust) from a Python MCP layer on Railway + PostgreSQL with 18 forced RLS, revision-pinned human approval stops, telemetry, custom Tinker LoRA, adversarial review, evals, and policy compliance checks. | Private, invite-only |
 | [contentkit](https://github.com/gabchess/contentkit) | Runtime-neutral content agent skills and JSON Schema contracts (`Node.js` and `Python`) so coding and writing harnesses produce verified, voice-checked drafts. | Private, invite-only |
 | [Thoth](https://github.com/gabchess/thoth) | Context-engineered local voice model and RAG harness (`Python`, `Llama 3.1 8B`, `GGUF` via `llama.cpp`) designed to ground generated claims locally. | Private, invite-only |
 | [Thoth Writer](https://github.com/gabchess/thoth-writer) | Training and verification toolkit (`Python`, `LoRA`, `llama.cpp`, `inspect-ai`) pairing fine-tuned adapters with blind preference and `RAGAS` evals. | Private, invite-only |
