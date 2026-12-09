@@ -8,7 +8,7 @@ Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I bu
 
 **Core stack:** TypeScript, Python, Next.js, Node.js, Rust, React Native, Mastra, MCP, context engineering, agent harnesses, deterministic evals, inspect-ai, RAGAS, AI governance, guardrails, LoRA/PEFT, llama.cpp, PyTorch, TensorFlow, SQL, PostgreSQL (RLS), Docker.
 
-Open to remote worldwide. [Hire FDE](https://gabeonchain.com/hire-forward-deployed-engineer) · [Hire Marketing](https://gabeonchain.com/hire-marketing-engineer) · [Craft Lab](https://gabeonchain.com/taste/craft-lab) · [Kitchen Sink](https://gabeonchain.com/kitchen-sink) · [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-Resume.pdf) · [Book a call](https://calendly.com/gabchess)
+Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-Resume.pdf) · [Book a call](https://calendly.com/gabchess)
 
 <a href="https://gabeonchain.com/engineering"><img alt="Engineering" src="https://img.shields.io/badge/-Engineering-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzU2YzJkNiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 <a href="https://gabeonchain.com/marketing"><img alt="Marketing" src="https://img.shields.io/badge/-Marketing-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2YyYTY1YSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
