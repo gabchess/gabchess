@@ -2,7 +2,7 @@
 
 # Gabriel Abreu (Gabe)
 
-<a href="https://gabeonchain.com"><img src="assets/github-banner.png" width="100%" alt="Pixel art of a person working at a desk"></a>
+<a href="https://gabeonchain.com"><img src="assets/github-banner.png" width="100%" alt="Pixel art of a person working at a desk in a home office at night"></a>
 
 Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build verifiable AI agent systems with deterministic evals and human checkpoints.
 
@@ -12,12 +12,14 @@ In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
 
 **Core stack:** TypeScript, Python, Next.js, Node.js, Rust, React Native, Mastra, MCP, context engineering, agent harnesses, deterministic evals, inspect-ai, RAGAS, AI governance, guardrails, LoRA/PEFT, llama.cpp, PyTorch, TensorFlow, SQL, PostgreSQL (RLS), Docker.
 
-Open to remote worldwide. [Hire FDE](https://gabeonchain.com/hire-forward-deployed-engineer) · [Hire Marketing](https://gabeonchain.com/hire-marketing-engineer) · [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-Resume.pdf) · [Book a call](https://calendly.com/gabchess)
+Open to remote worldwide. [Hire FDE](https://gabeonchain.com/hire-forward-deployed-engineer) · [Hire Marketing](https://gabeonchain.com/hire-marketing-engineer) · [Craft Lab](https://gabeonchain.com/taste/craft-lab) · [Kitchen Sink](https://gabeonchain.com/kitchen-sink) · [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-Resume.pdf) · [Book a call](https://calendly.com/gabchess)
 
-<a href="https://gabeonchain.com/engineering"><img alt="Engineering" src="https://img.shields.io/badge/-Engineering-1e3a4c?style=for-the-badge&labelColor=1e3a4c&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzkxYjBjNCIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
-<a href="https://gabeonchain.com/marketing"><img alt="Marketing" src="https://img.shields.io/badge/-Marketing-29261f?style=for-the-badge&labelColor=29261f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2VmYjc3ZSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
-<a href="https://gabeonchain.com/blog.html"><img alt="Blog" src="https://img.shields.io/badge/-Blog-29261f?style=for-the-badge&labelColor=29261f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2M0YmFhYiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
-<a href="https://gabeonchain.com/contact.html"><img alt="Contact" src="https://img.shields.io/badge/-Contact-29261f?style=for-the-badge&labelColor=29261f&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2M0YmFhYiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://gabeonchain.com/engineering"><img alt="Engineering" src="https://img.shields.io/badge/-Engineering-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzU2YzJkNiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://gabeonchain.com/marketing"><img alt="Marketing" src="https://img.shields.io/badge/-Marketing-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2YyYTY1YSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://gabeonchain.com/taste/craft-lab"><img alt="Craft Lab" src="https://img.shields.io/badge/-Craft%20Lab-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzU2YzJkNiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://gabeonchain.com/kitchen-sink"><img alt="Kitchen Sink" src="https://img.shields.io/badge/-Kitchen%20Sink-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2Y0ZjFlYSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://gabeonchain.com/blog.html"><img alt="Blog" src="https://img.shields.io/badge/-Blog-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzk5YTRiMiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
+<a href="https://gabeonchain.com/contact.html"><img alt="Contact" src="https://img.shields.io/badge/-Contact-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2Y0ZjFlYSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 
 </div>
 
@@ -25,6 +27,7 @@ Open to remote worldwide. [Hire FDE](https://gabeonchain.com/hire-forward-deploy
 |:--|:--|
 | [Engineering](https://gabeonchain.com/engineering) · Forward Deployed Engineer | I embed with teams to scope customer workflows inside production repos and ship MCP servers or RAG pipelines with policy guardrails, verified by deterministic evals, inspect-ai, RAGAS, and human checkpoints. |
 | [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer | I combine technical positioning with product education (92% of active allocators moved across 260 wallets at Octant), then build SEO/AEO (llms.txt, text/markdown) and GTM workflows that bring in demos and pipeline. |
+| [Craft Lab](https://gabeonchain.com/taste/craft-lab) · [Kitchen Sink](https://gabeonchain.com/kitchen-sink) | Interactive verification benches testing compositor motion curves (`160ms` snap), WCAG luminance math, hairline structure, and component state contracts. |
 
 How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
 
