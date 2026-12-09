@@ -4,11 +4,7 @@
 
 <a href="https://gabeonchain.com"><img src="assets/github-banner.png" width="100%" alt="Pixel art of a person working at a desk in a home office at night"></a>
 
-Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build verifiable AI agent systems with deterministic evals and human checkpoints.
-
-Across 15 years in marketing and 6 years with Web3 teams (Octant, Ankr, Chainlink Labs, and freelance clients), my work generated 25M+ impressions and 10K+ inbound applications.
-
-In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
+Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build verifiable AI agent systems with deterministic evals and human checkpoints. In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
 
 **Core stack:** TypeScript, Python, Next.js, Node.js, Rust, React Native, Mastra, MCP, context engineering, agent harnesses, deterministic evals, inspect-ai, RAGAS, AI governance, guardrails, LoRA/PEFT, llama.cpp, PyTorch, TensorFlow, SQL, PostgreSQL (RLS), Docker.
 
