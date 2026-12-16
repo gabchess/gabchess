@@ -224,15 +224,6 @@ On Immunefi, Quantus paid me for 2 findings: 1 High and 1 Medium. I wrote up a b
 
 At a barbecue, a childhood friend told me his painting studio needed more students. I built a landing page for his studio with local SEO and structured data for search and AI discovery. A few weeks later, demand had grown enough that he had to open a waitlist.
 
-## <img src="assets/icons/graduation-cap.svg" width="22" height="22" alt=""> Education & courses
-
-- MBA in Applied AI Software Engineering, UniPDS (480 hours, completed 2026)
-- Claude Code Architect
-- Forward Deployed Engineer, Anthropic
-- AI Coding Crash Course & Software Factories for Real Engineers, Matt Pocock (AI Hero)
-- AI for UI, Emil Kowalski
-- Answer Engine Optimization (AEO) & AI Engineering Pod, Profound (both completed)
-
 ## <img src="assets/icons/package.svg" width="22" height="22" alt=""> Also built
 
 [Clawmanship](https://github.com/gabchess/clawmanship) · [SafeSkill](https://github.com/gabchess/safeskill) · [Solana Ship Gate](https://github.com/gabchess/solana-ship-gate) · [Solana Narrative Tracker](https://github.com/gabchess/solana-narrative-tracker) · [Prediction Pari Market](https://github.com/gabchess/worldcup-pari-market) · [Privacy for Solana](https://github.com/gabchess/kageb) · [Patronus](https://github.com/gabchess/patronus) · [SolGuard](https://github.com/gabchess/solguard) · [Agenthub](https://github.com/gabchess/agenthub) · [E-commerce Data Analysis with pandas](https://github.com/gabchess/ecommerce-sales-analysis) · [WalletBrief for Monad](https://github.com/gabchess/walletbrief-monad)
