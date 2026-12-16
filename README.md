@@ -14,8 +14,6 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 
 <a href="https://gabeonchain.com/engineering"><img alt="Engineering" src="https://img.shields.io/badge/-Engineering-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzU2YzJkNiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 <a href="https://gabeonchain.com/marketing"><img alt="Marketing" src="https://img.shields.io/badge/-Marketing-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2YyYTY1YSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
-<a href="https://gabeonchain.com/taste/craft-lab"><img alt="Craft Lab" src="https://img.shields.io/badge/-Craft%20Lab-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzU2YzJkNiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
-<a href="https://gabeonchain.com/kitchen-sink"><img alt="Kitchen Sink" src="https://img.shields.io/badge/-Kitchen%20Sink-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2Y0ZjFlYSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 <a href="https://gabeonchain.com/blog.html"><img alt="Blog" src="https://img.shields.io/badge/-Blog-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzk5YTRiMiIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 <a href="https://gabeonchain.com/contact.html"><img alt="Contact" src="https://img.shields.io/badge/-Contact-0d0f12?style=for-the-badge&labelColor=14181f&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2Y0ZjFlYSIgZD0iTTEyIDNsOSA5LTkgOS05LTl6Ii8%2BPC9zdmc%2B"></a>
 
@@ -165,9 +163,10 @@ Public repos you can read, run & fork.
 | [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Neo4j, TanStack Start | Open source |
 | [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript, Vercel AI SDK, Firecrawl, Next.js | Open source |
 | [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against your limits before it signs. | TypeScript, Node.js, MCP SDK | Open source, MIT |
-| [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python, x404, Web3 | Open source, MIT |
+| [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python, x402, Web3 | Open source, MIT |
 | [Webhook reconcile](https://github.com/gabchess/helius-webhook-reconcile) | A CLI that finds the Helius webhook events your app missed and writes a backfill you can replay. Helius API. | Rust, Helius RPC, clap | Open source, MIT |
 | [Solana tx doctor](https://github.com/gabchess/solana-tx-doctor) | A debugger that names why a Solana transaction failed. Helius, Anchor & a Claude Code skill. | Rust, Helius RPC, Anchor | Open source |
+| [Grimoire](https://github.com/gabchess/grimoire) | A web app where you paste a failed Solana transaction and plain code names the root cause, the fix and the log line that proves it. Helius & Solana RPC. | TypeScript, Next.js, React | Open source, MIT |
 
 ## <img src="assets/icons/workflow.svg" width="22" height="22" alt=""> Marketing workflows
 
@@ -225,9 +224,18 @@ On Immunefi, Quantus paid me for 2 findings: 1 High and 1 Medium. I wrote up a b
 
 At a barbecue, a childhood friend told me his painting studio needed more students. I built a landing page for his studio with local SEO and structured data for search and AI discovery. A few weeks later, demand had grown enough that he had to open a waitlist.
 
+## <img src="assets/icons/graduation-cap.svg" width="22" height="22" alt=""> Education & courses
+
+- MBA in Applied AI Software Engineering, UniPDS (480 hours, completed 2026)
+- Claude Code Architect
+- Forward Deployed Engineer, Anthropic
+- AI Coding Crash Course & Software Factories for Real Engineers, Matt Pocock (AI Hero)
+- AI for UI, Emil Kowalski
+- Answer Engine Optimization (AEO) & AI Engineering Pod, Profound (both completed)
+
 ## <img src="assets/icons/package.svg" width="22" height="22" alt=""> Also built
 
-[Clawmanship](https://github.com/gabchess/clawmanship) · [SafeSkill](https://github.com/gabchess/safeskill) · [Grimoire](https://github.com/gabchess/grimoire) · [Solana Ship Gate](https://github.com/gabchess/solana-ship-gate) · [Solana Narrative Tracker](https://github.com/gabchess/solana-narrative-tracker) · [Prediction Pari Market](https://github.com/gabchess/worldcup-pari-market) · [Privacy for Solana](https://github.com/gabchess/kageb) · [Patronus](https://github.com/gabchess/patronus) · [SolGuard](https://github.com/gabchess/solguard) · [Agenthub](https://github.com/gabchess/agenthub) · [E-commerce Data Analysis with pandas](https://github.com/gabchess/ecommerce-sales-analysis) · [WalletBrief for Monad](https://github.com/gabchess/walletbrief-monad)
+[Clawmanship](https://github.com/gabchess/clawmanship) · [SafeSkill](https://github.com/gabchess/safeskill) · [Solana Ship Gate](https://github.com/gabchess/solana-ship-gate) · [Solana Narrative Tracker](https://github.com/gabchess/solana-narrative-tracker) · [Prediction Pari Market](https://github.com/gabchess/worldcup-pari-market) · [Privacy for Solana](https://github.com/gabchess/kageb) · [Patronus](https://github.com/gabchess/patronus) · [SolGuard](https://github.com/gabchess/solguard) · [Agenthub](https://github.com/gabchess/agenthub) · [E-commerce Data Analysis with pandas](https://github.com/gabchess/ecommerce-sales-analysis) · [WalletBrief for Monad](https://github.com/gabchess/walletbrief-monad)
 
 ---
 
