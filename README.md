@@ -228,9 +228,10 @@ At a barbecue, a childhood friend told me his painting studio needed more studen
 
 - MBA in Applied AI Software Engineering, UniPDS (480 hours, completed 2026)
 - Claude Code Architect
+- Forward Deployed Engineer, Anthropic
 - AI Coding Crash Course & Software Factories for Real Engineers, Matt Pocock (AI Hero)
 - AI for UI, Emil Kowalski
-- Answer Engine Optimization (AEO) & AI Engineering Pod, Profound
+- Answer Engine Optimization (AEO) & AI Engineering Pod, Profound (both completed)
 
 ## <img src="assets/icons/package.svg" width="22" height="22" alt=""> Also built
 
