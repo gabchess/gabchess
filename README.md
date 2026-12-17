@@ -32,6 +32,7 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 | [Launch Factory](https://github.com/gabchess/launch-factory) · [Case study](https://gabeonchain.com/work/launch-factory) | Claude Code plugin, Cowork skill, JavaScript, Python, claim-verification checks | Numbered source claims with "Not traced" checks and human signoff | Open source, MIT |
 | [Banner Factory](https://gabeonchain.com/work/banner-factory) | Next.js, TypeScript, Mastra, Sharp, deterministic fallback | 1,578 of 2,824 sampled catalog seeds resolved in offline diagnostic with image stubs; sanitized fixtures | Sanitized case study |
 | [Crash Lab & Thoth Eval](https://gabeonchain.com/work/crash-lab) | TypeScript, Docker (Crash Lab); Python, LoRA/PEFT, llama.cpp, RAGAS, inspect-ai (Thoth) | 19 of 20 float-helper runs were false passes, all caught by held-out checks (excuse-contagion, 2026-11-21) | Synthetic public pack |
+| [RealCount](https://github.com/gabchess/realcountv2) · [Case study](https://gabeonchain.com/work/realcount) · [Live demo](https://gabeonchain.com/realcount/) | Python, X API v2, heuristic bot and inactivity scoring, human approval gate | 2,216 of my 5,235 X followers not flagged; 3,011 inactive 60+ days, 593 likely bots, 454 flagged accounts kept | Open source, Apache-2.0 |
 
 ## <img src="assets/icons/app-window.svg" width="22" height="22" alt=""> Apps & products
 
