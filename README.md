@@ -28,11 +28,11 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 
 | Proof package | Stack & focus | What it does | Access |
 |:--|:--|:--|:--|
-| [Hedwig](https://github.com/gabchess/hedwig) · [Case study](https://gabeonchain.com/work/hedwig) | TypeScript, Node.js, MCP SDK, AI governance, policy compliance, deterministic guardrails | Checks an agent's onchain payment against your limits before it signs. 57/57 deterministic payment evals pass. | Open source, MIT |
+| [Hedwig](https://github.com/gabchess/hedwig) · [Case study](https://gabeonchain.com/work/hedwig) | TypeScript, Node.js, MCP SDK, AI governance, policy compliance, deterministic guardrails | Checks an agent's onchain payment against your limits before it signs | Open source, MIT |
 | [Launch Factory](https://github.com/gabchess/launch-factory) · [Case study](https://gabeonchain.com/work/launch-factory) | Claude Code plugin, Cowork skill, JavaScript, Python, claim-verification checks | Turns one release into launch posts where every claim quotes its source & a person signs off | Open source, MIT |
 | [Banner Factory](https://gabeonchain.com/work/banner-factory) | Next.js, TypeScript, Mastra, Sharp, deterministic fallback | Shows returning shoppers a hero banner for a product they looked at & suggests related ones | Private, invite-only |
 | [Crash Lab & Thoth Eval](https://gabeonchain.com/work/crash-lab) | TypeScript, Docker (Crash Lab); Python, LoRA/PEFT, llama.cpp, RAGAS, inspect-ai (Thoth); ML/DL evals | Shows whether an instruction change makes a coding agent better or worse, as in the excuse-contagion run, & scores each Thoth fine-tune on a sealed holdout | Local model, private |
-| [RealCount](https://github.com/gabchess/realcountv2) · [Case study](https://gabeonchain.com/work/realcount) · [Live demo](https://gabeonchain.com/realcount/) | Python, X API v2, heuristic bot and inactivity scoring, human approval gate | Shows a creator which followers are inactive or likely bots, and a person approves every removal. 2,216 of my 5,235 X followers came back not flagged. | Open source, Apache-2.0 |
+| [RealCount](https://github.com/gabchess/realcountv2) · [Case study](https://gabeonchain.com/work/realcount) · [Live demo](https://gabeonchain.com/realcount/) | Python, X API v2, heuristic bot and inactivity scoring, human approval gate | Shows a creator which followers are inactive or likely bots, and a person approves every removal | Open source, Apache-2.0 |
 
 ## <img src="assets/icons/app-window.svg" width="22" height="22" alt=""> Apps & products
 
