@@ -22,7 +22,7 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 | Path | What I do |
 |:--|:--|
 | [Engineering](https://gabeonchain.com/engineering) · Forward Deployed Engineer | I embed with teams to scope customer workflows inside production repos and ship MCP servers or RAG pipelines with policy guardrails, verified by deterministic evals, inspect-ai, RAGAS, and human checkpoints. |
-| [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer | I combine technical positioning with product education (92% of active allocators moved across 260 wallets at Octant), then build SEO/AEO (llms.txt, text/markdown) and GTM workflows that bring in demos and pipeline. |
+| [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer | I combine technical positioning with product education, then build SEO/AEO (llms.txt, text/markdown) and GTM workflows that bring in demos and pipeline. |
 
 ## <img src="assets/icons/puzzle.svg" width="22" height="22" alt=""> Public proof packages
 
@@ -30,8 +30,8 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 |:--|:--|:--|:--|
 | [Hedwig](https://github.com/gabchess/hedwig) · [Case study](https://gabeonchain.com/work/hedwig) | TypeScript, Node.js, MCP SDK, AI governance, policy compliance, deterministic guardrails | 57/57 deterministic payment evals (0 wrong proceeds, 0 over-blocked, allow/deny/escalate verdicts) | Open source, MIT |
 | [Launch Factory](https://github.com/gabchess/launch-factory) · [Case study](https://gabeonchain.com/work/launch-factory) | Claude Code plugin, Cowork skill, JavaScript, Python, claim-verification checks | Numbered source claims with "Not traced" checks and human signoff | Open source, MIT |
-| [Banner Factory](https://gabeonchain.com/work/banner-factory) | Next.js, TypeScript, Mastra, Sharp, deterministic fallback | 1,578 of 2,824 sampled catalog seeds resolved in offline diagnostic with image stubs; sanitized fixtures | Sanitized case study |
-| [Crash Lab & Thoth Eval](https://gabeonchain.com/work/crash-lab) | TypeScript, Docker (Crash Lab); Python, LoRA/PEFT, llama.cpp, RAGAS, inspect-ai (Thoth) | 19 of 20 float-helper runs were false passes, all caught by held-out checks (excuse-contagion, 2026-11-21) | Synthetic public pack |
+| [Banner Factory](https://gabeonchain.com/work/banner-factory) | Next.js, TypeScript, Mastra, Sharp, deterministic fallback | Shows returning shoppers a hero banner for a product they looked at & suggests related ones | Open source, MIT |
+| [Crash Lab & Thoth Eval](https://gabeonchain.com/work/crash-lab) | TypeScript, Docker (Crash Lab); Python, LoRA/PEFT, llama.cpp, RAGAS, inspect-ai, kernel | (excuse-contagion) ML/DL | Local model, private |
 | [RealCount](https://github.com/gabchess/realcountv2) · [Case study](https://gabeonchain.com/work/realcount) · [Live demo](https://gabeonchain.com/realcount/) | Python, X API v2, heuristic bot and inactivity scoring, human approval gate | 2,216 of my 5,235 X followers not flagged; 3,011 inactive 60+ days, 593 likely bots, 454 flagged accounts kept | Open source, Apache-2.0 |
 
 ## <img src="assets/icons/app-window.svg" width="22" height="22" alt=""> Apps & products
