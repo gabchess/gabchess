@@ -6,7 +6,7 @@
 
 Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build verifiable AI agent systems with deterministic evals and human checkpoints. In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
 
-**Core stack:** TypeScript, Python, Next.js, Node.js, Rust, React Native, Mastra, MCP, context engineering, agent harnesses, deterministic evals, inspect-ai, RAGAS, AI governance, guardrails, LoRA/PEFT, llama.cpp, PyTorch, TensorFlow, SQL, PostgreSQL (RLS), Docker.
+**Core stack:** TypeScript, Python, Next.js, Node.js, Rust, React Native, Mastra, MCP, context engineering, agent harnesses, deterministic evals, inspect-ai, RAGAS, AI governance, guardrails, LoRA/PEFT fine-tuning, Transformers, vLLM, Modal, llama.cpp, PyTorch, TensorFlow, SQL, PostgreSQL (RLS), Docker.
 
 How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
 
@@ -40,8 +40,8 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 |:--|:--|:--|
 | [Content Factory](https://github.com/gabchess/content-factory) | A multi-agent content engine with human approval gates, adversarial review, evals, and policy compliance checks. Dust, Python MCP, Railway, PostgreSQL (18 forced RLS) & Tinker LoRA. | Private, invite-only |
 | [contentkit](https://github.com/gabchess/contentkit) | A kit of content agents & skills that any agent runtime can load to write on brand. Node.js, Python & JSON Schema. | Private, invite-only |
-| [Thoth](https://github.com/gabchess/thoth) | A local model trained to write in my voice. Python, Llama 3.1 8B & llama.cpp. | Private, invite-only |
-| [Thoth Writer](https://github.com/gabchess/thoth-writer) | The ML toolkit that fine-tunes my local model and tests it with blind preference evals. Python, LoRA, llama.cpp & inspect-ai. | Private, invite-only |
+| [Thoth](https://github.com/gabchess/thoth) | A writing model fine-tuned on my voice. LoRA on Inkling-2-Mini for hosted drafts, Llama 3.1 8B on llama.cpp for local ones. | Private, invite-only |
+| [Thoth Writer](https://github.com/gabchess/thoth-writer) | The ML toolkit that fine-tunes Thoth and scores each version on an HMAC-sealed holdout before a blind preference test. PyTorch, PEFT, vLLM on Modal, llama.cpp, MCP & inspect-ai. | Private, invite-only |
 | [Banner Factory](https://github.com/gabchess/personalized-banner-engine) | Shows returning shoppers a hero banner for a product they looked at & suggests related ones. Next.js, Mastra & Sharp. | Private, invite-only |
 | [Maria](https://meetmaria.app) | An iOS app that gives older adults a plain-language second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model. | iOS app |
 | [Tixmancer](https://tixmancer.xyz) | An AI agent that hunts secondhand finds within your budget like a garage sale flipper. TypeScript, Vercel AI SDK, Coinbase CDP & x402. | Web app |
@@ -161,7 +161,7 @@ Public repos you can read, run & fork.
 
 | Project | What it does | Stack | Access |
 |:--|:--|:--|:--|
-| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Neo4j, TanStack Start | Open source |
+| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Relate (Cypher), TanStack Start | Open source |
 | [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript, Vercel AI SDK, Firecrawl, Next.js | Open source |
 | [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against your limits before it signs. | TypeScript, Node.js, MCP SDK | Open source, MIT |
 | [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python, x402, Web3 | Open source, MIT |
