@@ -4,9 +4,9 @@
 
 <a href="https://gabeonchain.com"><img src="assets/github-banner.png" width="100%" alt="Pixel art of a person working at a desk in a home office at night"></a>
 
-Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build verifiable AI agent systems with deterministic evals and human checkpoints. In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
+Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build AI systems that do real work for a team. Tests check the output, and a person approves what ships. In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
 
-**Core stack:** TypeScript, Python, Next.js, Node.js, Rust, React Native, Mastra, MCP, context engineering, agent harnesses, deterministic evals, inspect-ai, RAGAS, AI governance, guardrails, LoRA/PEFT fine-tuning, Transformers, vLLM, Modal, llama.cpp, PyTorch, TensorFlow, SQL, PostgreSQL (RLS), Docker.
+**Agents:** MCP, Mastra, context engineering, inspect-ai · **Models:** PyTorch, LoRA/PEFT, vLLM, Modal, llama.cpp · **Apps:** TypeScript, Python, Next.js, React Native, PostgreSQL, Docker
 
 How I work: [Intro video](https://www.youtube.com/watch?v=BBRXK4ttBz8) · [Creative video](https://x.com/gabe_onchain/status/2102126157378249038?s=20) · [Building with AI](https://github.com/gabchess/operating-thoughts/blob/main/how-i-think-about-ai.md)
 
@@ -24,6 +24,15 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 | [Engineering](https://gabeonchain.com/engineering) · Forward Deployed Engineer | I embed with teams to scope customer workflows inside production repos and ship MCP servers or RAG pipelines with policy guardrails, verified by deterministic evals, inspect-ai, RAGAS, and human checkpoints. |
 | [Marketing](https://gabeonchain.com/marketing) · Marketing Engineer | I combine technical positioning with product education, then build SEO/AEO (llms.txt, text/markdown) and GTM workflows that bring in demos and pipeline. |
 
+## <img src="assets/icons/workflow.svg" width="22" height="22" alt=""> Systems I run & build
+
+| System | What it does | Stack | Access |
+|:--|:--|:--|:--|
+| Company OS | A second brain for a one-person company. It keeps decisions, clients and open promises in plain files, and agents read them before they answer. | Claude Code, Agent Skills, Markdown, Node.js | Private |
+| Team OS | A shared kitchen for a team's Claude workflows. Teammates order from one menu without opening a terminal. | Claude plugins, Node.js, Python | Private client work |
+| Content OS | A Claude plugin that turns a team's own context into checked drafts, then packs it for handoff. | Agent Skills, Node.js, safety hooks | Private client work |
+| Software Factory | The repos that run my coding agents. One agent builds, another reviews the exact commit, and a merge needs a passing verdict. | JavaScript, TypeScript, Docker | [Private, invite-only](#custom-designed-ai-harness) |
+
 ## <img src="assets/icons/puzzle.svg" width="22" height="22" alt=""> Public proof packages
 
 | Proof package | Stack & focus | What it does | Access |
@@ -32,7 +41,7 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 | [Launch Factory](https://github.com/gabchess/launch-factory) · [Case study](https://gabeonchain.com/work/launch-factory) | Claude Code plugin, Cowork skill, JavaScript, Python, claim-verification checks | Turns one release into launch posts where every claim quotes its source & a person signs off | Open source, MIT |
 | [Banner Factory](https://gabeonchain.com/work/banner-factory) | Next.js, TypeScript, Mastra, Sharp, deterministic fallback | Shows returning shoppers a hero banner for a product they looked at & suggests related ones | Private, invite-only |
 | [Crash Lab & Thoth Eval](https://gabeonchain.com/work/crash-lab) | TypeScript, Docker (Crash Lab); Python, LoRA/PEFT, llama.cpp, RAGAS, inspect-ai (Thoth); ML/DL evals | Shows whether an instruction change makes a coding agent better or worse, as in the excuse-contagion run, & scores each Thoth fine-tune on a sealed holdout | Local model, private |
-| [RealCount](https://github.com/gabchess/realcountv2) · [Case study](https://gabeonchain.com/work/realcount) · [Live demo](https://gabeonchain.com/realcount/) | Python, X API v2, heuristic bot and inactivity scoring, human approval gate | Shows a creator which followers are inactive or likely bots, and a person approves every removal | Open source, Apache-2.0 |
+| [RealCount](https://github.com/gabchess/realcountv2) · [Case study](https://gabeonchain.com/work/realcount) · [Live demo](https://gabeonchain.com/realcount/) | Python, X API v2, Relate (Cypher), optional Neo4j adapter | Shows a creator which X followers look inactive or like bots, and a person approves every removal | Open source, Apache-2.0 |
 
 ## <img src="assets/icons/app-window.svg" width="22" height="22" alt=""> Apps & products
 
@@ -42,7 +51,6 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 | [contentkit](https://github.com/gabchess/contentkit) | A kit of content agents & skills that any agent runtime can load to write on brand. Node.js, Python & JSON Schema. | Private, invite-only |
 | [Thoth](https://github.com/gabchess/thoth) | A writing model fine-tuned on my voice. LoRA on Inkling-2-Mini for hosted drafts, Llama 3.1 8B on llama.cpp for local ones. | Private, invite-only |
 | [Thoth Writer](https://github.com/gabchess/thoth-writer) | The ML toolkit that fine-tunes Thoth and scores each version on an HMAC-sealed holdout before a blind preference test. PyTorch, PEFT, vLLM on Modal, llama.cpp, MCP & inspect-ai. | Private, invite-only |
-| [Banner Factory](https://github.com/gabchess/personalized-banner-engine) | Shows returning shoppers a hero banner for a product they looked at & suggests related ones. Next.js, Mastra & Sharp. | Private, invite-only |
 | [Maria](https://meetmaria.app) | An iOS app that gives older adults a plain-language second opinion on a suspicious message. React Native, Expo & TypeScript for the app, TensorFlow & PyTorch for the model. | iOS app |
 | [Tixmancer](https://tixmancer.xyz) | An AI agent that hunts secondhand finds within your budget like a garage sale flipper. TypeScript, Vercel AI SDK, Coinbase CDP & x402. | Web app |
 
@@ -62,7 +70,7 @@ The orchestrator routes each task and never builds. Workers load only the rules 
 | Harness | What it does | Access |
 |:--|:--|:--|
 | [Agent Factory](https://github.com/gabchess/agent-factory) | The shared rules, skills & checks every agent working for me follows, so any harness does the work the same way. JavaScript & Markdown. | Private, invite-only |
-| [Review Factory](https://github.com/gabchess/review-factory) | A multi-agent code review that catches defects before merge, scored on bugs its reviewers never saw. | Private, invite-only |
+| [Review Factory](https://github.com/gabchess/review-factory) | A multi-agent code review that checks one exact commit and needs evidence for each finding. | Private, invite-only |
 | [Crash Lab](https://github.com/gabchess/agent-workflow-crash-lab) | A test lab that shows whether an instruction change makes a coding agent better or quietly breaks it. TypeScript & Docker. | Private, invite-only |
 | [HyperBots](https://github.com/gabchess/HyperBots) | A team of specialist agents for software & marketing work. Python, TypeScript & shell. | Private, invite-only |
 | [OpSec](https://github.com/gabchess/BountyHarness) | A security research harness that takes a finding from code review to a PoC I submit. Python, Solidity & shell. | Private, invite-only |
@@ -88,7 +96,7 @@ Agent skills I ship in [gabchess/skills](https://github.com/gabchess/skills). Ea
 | [3d-cinematic-website](https://github.com/gabchess/skills/tree/main/skills/websites/3d-cinematic-website) | Turns one page of your site into a cinematic scroll scene. |
 
 <details>
-<summary>23 more skills</summary>
+<summary>More skills</summary>
 
 **Marketing**
 
@@ -161,7 +169,6 @@ Public repos you can read, run & fork.
 
 | Project | What it does | Stack | Access |
 |:--|:--|:--|:--|
-| [RealCount](https://github.com/gabchess/realcountv2) | A follower graph that shows a creator which followers look alike and which ones interact, demoed on synthetic X accounts. Relate graph, Streamlit & MCP. | Python, Relate (Cypher), TanStack Start | Open source |
 | [deadcodefix](https://github.com/gabchess/deadcodefix) | A harness audit that finds what breaks after a model or SDK upgrade and which old workarounds you can delete. Firecrawl & Vercel AI SDK. | TypeScript, Vercel AI SDK, Firecrawl, Next.js | Open source |
 | [Hedwig](https://github.com/gabchess/hedwig) | An MCP server that checks an agent's onchain payment against your limits before it signs. | TypeScript, Node.js, MCP SDK | Open source, MIT |
 | [Scout](https://github.com/gabchess/scout-onchain) | An onchain portfolio manager for AI agents that proposes DCA buys and waits for your approval. MCP & Zerion API. | Python, x402, Web3 | Open source, MIT |
