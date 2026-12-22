@@ -4,7 +4,7 @@
 
 <a href="https://gabeonchain.com"><img src="assets/github-banner.png" width="100%" alt="Pixel art of a person working at a desk in a home office at night"></a>
 
-Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build AI systems that do real work for a team. Tests check the output, and a person approves anything public. In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
+Hiii, I'm Gabe, a **Forward Deployed Engineer** and **Marketing Engineer**. I build AI agents for teams and test them before anyone relies on them. In 2026 I finished a 480-hour MBA in Applied AI Software Engineering at UniPDS.
 
 **Agents:** MCP, Mastra, context engineering, inspect-ai · **Models:** PyTorch, LoRA/PEFT, vLLM, Modal, llama.cpp · **Apps:** TypeScript, Python, Next.js, React Native, PostgreSQL, Docker
 
@@ -28,10 +28,10 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 
 | System | What it does | Stack | Access |
 |:--|:--|:--|:--|
-| Company OS | A second brain for a one-person company. It keeps decisions and promises in plain files that agents are told to read first. | Claude Code, Agent Skills, Markdown, Node.js | Private |
-| Team OS | One menu of Claude workflows for a team, built so teammates can run them without a terminal. | Claude plugins, Node.js | Private client work |
+| Company OS | A second brain for a one-person company. It keeps decisions and promises in plain files agents can read. | Claude Code, Agent Skills, Markdown, Node.js | Private |
+| Team OS | One menu of Claude workflows a team can run without a terminal. | Claude plugins, Node.js | Private client work |
 | Content OS | A Claude plugin that drafts from a team's own context and checks each draft with a script. A safety hook blocks direct publishing. | Agent Skills, Node.js | Private client work |
-| Software Factory | Rules & checks for my coding agents. One agent builds, a second one reviews the exact commit, and my merge rule asks for a passing verdict. | JavaScript, TypeScript, Docker | [Private, invite-only](#custom-designed-ai-harness) |
+| Software Factory | Rules & checks for my coding agents. One agent builds and a second one reviews the exact commit. | JavaScript, TypeScript, Docker | [Private, invite-only](#custom-designed-ai-harness) |
 
 ## <img src="assets/icons/puzzle.svg" width="22" height="22" alt=""> Public proof packages
 
@@ -41,7 +41,7 @@ Open to remote worldwide. [Resume (PDF)](https://gabeonchain.com/Gabriel-Abreu-R
 | [Launch Factory](https://github.com/gabchess/launch-factory) · [Case study](https://gabeonchain.com/work/launch-factory) | Claude Code plugin, Cowork skill, JavaScript, Python, claim-verification checks | Turns one release into launch posts where every claim quotes its source & a person signs off | Open source, MIT |
 | [Banner Factory](https://gabeonchain.com/work/banner-factory) | Next.js, TypeScript, Mastra, Sharp, deterministic fallback | Shows returning shoppers a hero banner for a product they looked at & suggests related ones | Private, invite-only |
 | [Crash Lab & Thoth Eval](https://gabeonchain.com/work/crash-lab) | TypeScript, Docker (Crash Lab); Python, LoRA/PEFT, llama.cpp, RAGAS, inspect-ai (Thoth); ML/DL evals | Shows whether an instruction change makes a coding agent better or worse, as in the excuse-contagion run, & scores Thoth fine-tunes on a sealed holdout | Local model, private |
-| [RealCount](https://github.com/gabchess/realcountv2) · [Case study](https://gabeonchain.com/work/realcount) · [Live demo](https://gabeonchain.com/realcount/) | Python, X API v2, Relate (Cypher), optional Neo4j adapter | Flags X followers that look inactive or like bots, and removes nothing until a person approves the list. The graph demo uses synthetic accounts | Open source, Apache-2.0 |
+| [RealCount](https://github.com/gabchess/realcountv2) · [Case study](https://gabeonchain.com/work/realcount) · [Live demo](https://gabeonchain.com/realcount/) | Python, X API v2, Relate (Cypher), optional Neo4j adapter | Flags X followers that look inactive or like bots, and removes only the ones a person approves. The graph demo uses synthetic accounts | Open source, Apache-2.0 |
 
 ## <img src="assets/icons/app-window.svg" width="22" height="22" alt=""> Apps & products
 
