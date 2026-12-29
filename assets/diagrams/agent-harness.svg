@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" width="480" height="520" role="img" aria-labelledby="harness-title harness-desc">
+  <title id="harness-title">Agent harness</title>
+  <desc id="harness-desc">An orchestrator reads the rules and briefs a worker. The worker loads skills and calls tools. An independent agent reviews one exact commit and sends back a verdict.</desc>
+  <!-- Tokens: gabchess/gabeonchain-cinematic design-system/tokens.json. Export at 3x with Inter 400, 500 and 600 loaded to agent-harness.png. -->
+  <style>
+    :root { --neutral: #0d0f12; --surface: #14181f; --ink: #f4f1ea; --muted: #9aa4b2; --border-elevated: #3e4a5c; --control-border: #5f6f85; --accent-cyan: #56c2d6; }
+    .ground { fill: var(--neutral); }
+    .box { fill: var(--surface); stroke: var(--border-elevated); stroke-width: 1; }
+    .focal { stroke: var(--accent-cyan); stroke-width: 1.5; }
+    .edge { fill: none; stroke: var(--control-border); stroke-width: 1.25; stroke-linejoin: round; }
+    .head { fill: var(--control-border); }
+    text { font-family: Inter, 'Segoe UI', system-ui, sans-serif; }
+    .name { fill: var(--ink); font-size: 16px; font-weight: 600; letter-spacing: -0.006em; text-anchor: middle; }
+    .kind { fill: var(--muted); font-size: 13px; font-weight: 400; text-anchor: middle; }
+    .label { fill: var(--ink); font-size: 13px; font-weight: 500; }
+    .mid { text-anchor: middle; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="7.5" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path class="head" d="M0 0.5 8 4 0 7.5Z"/></marker>
+  </defs>
+  <rect class="ground" width="480" height="520"/>
+
+  <g>
+    <path class="edge" data-edge="P&gt;O" marker-end="url(#arrow)" d="M56 72V160"/>
+    <path class="edge" data-edge="O&gt;P" marker-end="url(#arrow)" d="M120 160V72"/>
+    <path class="edge" data-edge="C&gt;R" marker-end="url(#arrow)" d="M320 72V160"/>
+    <path class="edge" data-edge="R&gt;O" marker-end="url(#arrow)" d="M280 180H160"/>
+    <path class="edge" data-edge="O&gt;W" marker-end="url(#arrow)" d="M56 216V304"/>
+    <path class="edge" data-edge="V&gt;O" marker-end="url(#arrow)" d="M372 304V260H220V200H160"/>
+    <path class="edge" data-edge="W&gt;V" marker-end="url(#arrow)" d="M160 324H280"/>
+    <path class="edge" data-edge="S&gt;W" marker-end="url(#arrow)" d="M372 448V404H220V344H160"/>
+    <path class="edge" data-edge="W&gt;T" marker-end="url(#arrow)" d="M56 360V448"/>
+    <path class="edge" data-edge="T&gt;W" marker-end="url(#arrow)" d="M120 448V360"/>
+  </g>
+
+  <text class="label" data-label="P&gt;O" x="64" y="120">task</text>
+  <text class="label" data-label="O&gt;P" x="128" y="120">report</text>
+  <text class="label" data-label="C&gt;R" x="328" y="120">tests rule changes</text>
+  <text class="label mid" data-label="R&gt;O" x="220" y="172">AGENTS.md</text>
+  <text class="label" data-label="O&gt;W" x="64" y="256">brief: skills and <tspan x="64" dy="17">tools to use</tspan></text>
+  <text class="label mid" data-label="V&gt;O" x="296" y="252">verdict</text>
+  <text class="label mid" data-label="W&gt;V" x="220" y="316">one exact commit</text>
+  <text class="label mid" data-label="S&gt;W" x="296" y="396">SKILL.md</text>
+  <text class="label" data-label="W&gt;T" x="64" y="408">calls</text>
+  <text class="label" data-label="T&gt;W" x="128" y="408">results</text>
+
+  <g data-node="P"><rect class="box" x="16" y="16" width="144" height="56" rx="4"/><text class="name" x="88" y="41">Gabe</text><text class="kind" x="88" y="60">person</text></g>
+  <g data-node="C"><rect class="box" x="280" y="16" width="184" height="56" rx="4"/><text class="name" x="372" y="41">Crash Lab</text><text class="kind" x="372" y="60">evals</text></g>
+  <g data-node="O"><rect class="box focal" x="16" y="160" width="144" height="56" rx="4"/><text class="name" x="88" y="185">Orchestrator</text><text class="kind" x="88" y="204">agent</text></g>
+  <g data-node="R"><rect class="box" x="280" y="160" width="184" height="56" rx="4"/><text class="name" x="372" y="185">agent-factory rules</text><text class="kind" x="372" y="204">repo</text></g>
+  <g data-node="W"><rect class="box" x="16" y="304" width="144" height="56" rx="4"/><text class="name" x="88" y="329">Worker</text><text class="kind" x="88" y="348">agent</text></g>
+  <g data-node="V"><rect class="box" x="280" y="304" width="184" height="56" rx="4"/><text class="name" x="372" y="329">Independent review</text><text class="kind" x="372" y="348">agent</text></g>
+  <g data-node="T"><rect class="box" x="16" y="448" width="144" height="56" rx="4"/><text class="name" x="88" y="473">Tools</text><text class="kind" x="88" y="492">MCP server</text></g>
+  <g data-node="S"><rect class="box" x="280" y="448" width="184" height="56" rx="4"/><text class="name" x="372" y="473">gabchess/skills</text><text class="kind" x="372" y="492">repo</text></g>
+</svg>
